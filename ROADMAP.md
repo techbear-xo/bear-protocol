@@ -11,3 +11,5 @@ See CHANGELOG.md. Test on iPhone before real use.
 - v0.8: chapter artwork and seasonal design.
 - v0.9: integration testing.
 - v1.0: Mountain Bear.
+
+- v0.3.2.1: Engine Monk UI refinement; remaining engine features and device tests pending.

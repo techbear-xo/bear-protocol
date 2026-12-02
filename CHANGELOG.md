@@ -45,3 +45,9 @@
 - Compact typed template cards and read-only Engine/Playground previews.
 - Collapsible history and advice, aligned bear icon, dynamic chevron, German date, contextual colors.
 - Existing training, progression, PR and storage logic retained.
+
+## v0.3.2.1 – The Engine Monk
+- Separate live and summary screens, compact timer controls and challenge round groups.
+- Challenge management mode, preview, weekday buttons and weekly quest rows.
+- Editable subtitles for strength, endurance and challenges; responsive date fields.
+- Pending: live segment timing, audio, pace/power PRs, playground editor and device testing.
