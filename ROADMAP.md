@@ -1,11 +1,10 @@
 # BEAR PROTOCOL
-## v0.3.0.2 – The Inner Monk
-See CHANGELOG.md. Test iPhone layout, timer, draft, offline, backup and upgrade before real use.
+## v0.3.1 – The Bear Remembers
+See CHANGELOG.md. Test on iPhone before real use.
 ## Next
-- v0.3.1: previous performance, progression advisor.
-- v0.3.2: cardio logger, ROTATE THE BEAR.
-- v0.4: anti-farming rules for flexible quests.
-- v0.4: Journey, attributes, skills, achievements, PRs.
+- v0.3.2 The Living Engine: editable cardio templates, cardio logger, progression, intervals; independent Challenge Workshop with freely scheduled challenges (PUSHI PUSHIES, ROTATE THE BEAR as examples, not hardcoded cardio components).
+- v0.3.3 The Playful Potato: editable Playground templates.
+- v0.4: Journey, attributes, skills, achievements, anti-farming.
 - v0.5: Playground, Academy, bosses.
 - v0.6: Chronicles calendar, ritual and mood history, charts, trail journal.
 - v0.7: Hibernation and recovery.

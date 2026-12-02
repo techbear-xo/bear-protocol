@@ -33,3 +33,10 @@
 - Template workshop management mode with archive/restore and compact preview cards.
 - Weekly planner aligned fields and live strength/cardio/rest counts.
 - Existing storage key and training logic retained; offline cache refreshed.
+
+## v0.3.1 – The Bear Remembers
+- Typed template registry with existing strength templates preserved; Engine and Playground visible, editing deferred.
+- Weekly overview includes Playground.
+- Previous work sets by exercise ID, muted prefill, RPE left blank, explicit set confirmation.
+- Progression advice with library step, target range and RPE; one or two sessions configurable globally; explicit acceptance.
+- New session PR snapshots in Quest Complete and Chronicles; baseline is not a PR. No retroactive PR generation.
