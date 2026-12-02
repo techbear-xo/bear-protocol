@@ -20,3 +20,9 @@
 - Persistent weekly planner; existing week and temporary swaps retained on upgrade.
 - Exercise snapshots and equipment in history/export. Existing storage key retained.
 - Deferred: progression, prior-performance autofill, cardio overhaul, anti-farming, unilateral side-specific logging. Timed/distance entries use the existing numeric reps field with a different displayed unit.
+
+## v0.3.0.1 – The Fancy Potato
+- Group exercise editor fields; consistent sizing and conditional progression section.
+- Align preview cards, equipment and targets; group essentials and wild slots.
+- Replace tool buttons with individual left-aligned cards and dedicated icons.
+- Preserve storage key and workout logic; refresh offline cache.
