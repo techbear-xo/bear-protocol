@@ -51,8 +51,3 @@
 - Challenge management mode, preview, weekday buttons and weekly quest rows.
 - Editable subtitles for strength, endurance and challenges; responsive date fields.
 - Pending: live segment timing, audio, pace/power PRs, playground editor and device testing.
-
-## v0.3.2.2 – The Horizontal Potato
-- Stack weekly challenges below main quests; align fields and filter segment inputs by device.
-- Optional live segment timing with pause and phase boundaries, editable summary segments.
-- Pending: device testing, audio, circular countdown, pace/power PRs.

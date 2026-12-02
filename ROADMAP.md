@@ -13,5 +13,3 @@ See CHANGELOG.md. Test on iPhone before real use.
 - v1.0: Mountain Bear.
 
 - v0.3.2.1: Engine Monk UI refinement; remaining engine features and device tests pending.
-
-- v0.3.2.2: Horizontal Potato layout and optional live segment timing; device verification pending.
