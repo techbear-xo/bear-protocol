@@ -1,4 +1,10 @@
 # Changelog
+## v0.2.2 – The Potato Polish
+- Align date and duration inputs; compact rest timer panel.
+- Explicit completion view state; guard against repeated finish and retain draft on failed save.
+- Ritual management toggle; custom edit/archive/add hidden during daily use. Standard rituals unchanged.
+- Preserve storage key and existing data; update offline cache.
+- iOS keyboard behavior still requires device testing.
 ## v0.2.1 – The Potato Refinement
 - Equal navigation tabs, inline SVG icons, original cabin artwork.
 - Ritual cards and custom rituals (edit/archive); existing dated mood and ritual data retained.

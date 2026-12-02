@@ -1,5 +1,5 @@
 # BEAR PROTOCOL
-## v0.2.1 – The Potato Refinement
+## v0.2.2 – The Potato Polish
 See CHANGELOG.md. Test iPhone layout, timer, draft, offline, backup and upgrade before real use.
 ## Next
 - v0.3: templates, exercise library, workout preview, cardio logger, ROTATE THE BEAR, progression advisor.
