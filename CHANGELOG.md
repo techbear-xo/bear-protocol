@@ -40,3 +40,8 @@
 - Previous work sets by exercise ID, muted prefill, RPE left blank, explicit set confirmation.
 - Progression advice with library step, target range and RPE; one or two sessions configurable globally; explicit acceptance.
 - New session PR snapshots in Quest Complete and Chronicles; baseline is not a PR. No retroactive PR generation.
+
+## v0.3.1.1 – The Wise Little Monk
+- Compact typed template cards and read-only Engine/Playground previews.
+- Collapsible history and advice, aligned bear icon, dynamic chevron, German date, contextual colors.
+- Existing training, progression, PR and storage logic retained.

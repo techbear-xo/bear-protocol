@@ -1,5 +1,5 @@
 # BEAR PROTOCOL
-## v0.3.1 – The Bear Remembers
+## v0.3.1.1 – The Wise Little Monk
 See CHANGELOG.md. Test on iPhone before real use.
 ## Next
 - v0.3.2 The Living Engine: editable cardio templates, cardio logger, progression, intervals; independent Challenge Workshop with freely scheduled challenges (PUSHI PUSHIES, ROTATE THE BEAR as examples, not hardcoded cardio components).
