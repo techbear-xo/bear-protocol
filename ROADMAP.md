@@ -1,11 +1,12 @@
 # BEAR PROTOCOL
-## v0.2 – The Potato Evolves
-- Base Camp: landscape, mood, mission, adventures, rituals
-- Weekly quest log, separate Engine A/B (legacy Engine records retained)
-- Workout elapsed timer, 90-second rest timer, exercise reordering
-- Quest completion summary with actual XP
-- Keep existing localStorage key and backup format
+## v0.2.1 – The Potato Refinement
+See CHANGELOG.md. Test iPhone layout, timer, draft, offline, backup and upgrade before real use.
 ## Next
-- Test on iPhone, offline, upgrade and backup restore
-- Exercise templates, PRs, achievements, skill trees, Academy, IndexedDB migration
-- Replace reference-image crop with original landscape artwork; refine icons
+- v0.3: templates, exercise library, workout preview, cardio logger, ROTATE THE BEAR, progression advisor.
+- v0.4: Journey, attributes, skills, achievements, PRs.
+- v0.5: Playground, Academy, bosses.
+- v0.6: Chronicles calendar, ritual and mood history, charts, trail journal.
+- v0.7: Hibernation and recovery.
+- v0.8: chapter artwork and seasonal design.
+- v0.9: integration testing.
+- v1.0: Mountain Bear.
