@@ -13,3 +13,10 @@
 - Existing storage key retained.
 ## v0.2 – The Potato Evolves
 - Base Camp, weekly plan, workout timers, quest summary.
+
+## v0.3.0 – The Training Potato
+- Exercise Library with equipment variants, search, filters, custom exercises, edit and archive/restore.
+- Strength templates, editable slots and targets, preview, duplication and archive.
+- Persistent weekly planner; existing week and temporary swaps retained on upgrade.
+- Exercise snapshots and equipment in history/export. Existing storage key retained.
+- Deferred: progression, prior-performance autofill, cardio overhaul, anti-farming, unilateral side-specific logging. Timed/distance entries use the existing numeric reps field with a different displayed unit.

@@ -1,8 +1,10 @@
 # BEAR PROTOCOL
-## v0.2.2 – The Potato Polish
+## v0.3.0 – The Training Potato
 See CHANGELOG.md. Test iPhone layout, timer, draft, offline, backup and upgrade before real use.
 ## Next
-- v0.3: templates, exercise library, workout preview, cardio logger, ROTATE THE BEAR, progression advisor.
+- v0.3.1: previous performance, progression advisor.
+- v0.3.2: cardio logger, ROTATE THE BEAR.
+- v0.4: anti-farming rules for flexible quests.
 - v0.4: Journey, attributes, skills, achievements, PRs.
 - v0.5: Playground, Academy, bosses.
 - v0.6: Chronicles calendar, ritual and mood history, charts, trail journal.
