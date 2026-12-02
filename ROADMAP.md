@@ -1,5 +1,5 @@
 # BEAR PROTOCOL
-## v0.3.0.1 – The Fancy Potato
+## v0.3.0.2 – The Inner Monk
 See CHANGELOG.md. Test iPhone layout, timer, draft, offline, backup and upgrade before real use.
 ## Next
 - v0.3.1: previous performance, progression advisor.

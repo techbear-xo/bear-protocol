@@ -26,3 +26,10 @@
 - Align preview cards, equipment and targets; group essentials and wild slots.
 - Replace tool buttons with individual left-aligned cards and dedicated icons.
 - Preserve storage key and workout logic; refresh offline cache.
+
+## v0.3.0.2 – The Inner Monk
+- Shared responsive form sizing and stacked labels; settings backup actions use a hidden native file picker.
+- Library filter grid, live result count and reset.
+- Template workshop management mode with archive/restore and compact preview cards.
+- Weekly planner aligned fields and live strength/cardio/rest counts.
+- Existing storage key and training logic retained; offline cache refreshed.
