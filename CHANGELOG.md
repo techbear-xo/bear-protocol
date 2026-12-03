@@ -110,3 +110,7 @@
 
 ## v0.3.5 – The Ticking Potato
 - Timer sounds, circular cardio/challenge countdowns, configurable preparation and circuit transitions, optional screen wake lock. Cardio PRs deferred.
+
+## v0.3.5.1 – The Polite Potato
+- Compact timer settings, switches, themed volume slider and segmented challenge settings.
+- Request ambient audio session where supported; discard interrupted or expired tones. iOS music coexistence requires device testing.
