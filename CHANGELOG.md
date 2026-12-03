@@ -114,3 +114,6 @@
 ## v0.3.5.1 – The Polite Potato
 - Compact timer settings, switches, themed volume slider and segmented challenge settings.
 - Request ambient audio session where supported; discard interrupted or expired tones. iOS music coexistence requires device testing.
+
+## v0.3.5.2 – The Loud Potato
+- Extend signal gain to 200% (twice previous maximum amplitude); higher cue frequencies for music audibility. Preserve saved volume and ambient audio mode. Device testing pending.
