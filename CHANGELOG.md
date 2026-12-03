@@ -1,3 +1,7 @@
+## v0.3.4 – The Unsupervised Bunny
+- Daily Rituals section aligned and moved above Daily Adventures.
+- Free strength and endurance sessions; exercise and workout favorites; free sessions do not complete planned quests. Existing storage key retained. Device testing pending.
+
 ## v0.3.3 – The Ritual Potato
 - 18 ritual presets, editable standard and custom rituals, weekday scheduling, icon selection, activation and deactivation. Existing ritual IDs and history retained. Device testing pending.
 
