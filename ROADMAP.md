@@ -11,3 +11,6 @@ Device testing pending.
 - v0.9 Great Potato Trial: feature freeze and device/field tests.
 ## v2.0 – The Potato Awakens
 Bear/Bunny identities, attributes, skill trees, achievements, Academy, bosses, seasonal world, hibernation and extended Chronicles.
+
+### v0.3.2.4
+- Navigation, duration display, daily XP cap and engine qualification feedback: implementation ready for device testing.

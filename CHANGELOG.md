@@ -63,3 +63,10 @@
 - Stack weekly challenges below main quests; align fields and filter segment inputs by device.
 - Optional live segment timing with pause and phase boundaries, editable summary segments.
 - Pending: device testing, audio, circular countdown, pace/power PRs.
+
+## v0.3.2.4 – The Even More Polished Potato
+- Session and actual main-part duration in minutes:seconds; numeric minutes retained in storage and CSV.
+- Align work-set controls; sticky back navigation and template type selection.
+- Daily reward cap per training kind; existing rewards retained.
+- Engine qualification feedback and comparison by training parameters rather than raw configuration serialization.
+- Native ritual prompts and confirmation dialogs retained pending ritual update and device testing.
