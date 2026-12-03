@@ -54,3 +54,5 @@ Bear/Bunny identities, attributes, skill trees, achievements, Academy, bosses, s
 - v0.3.5.1: Timer design polish and ambient audio experiment; device verification pending. Cardio PRs next.
 
 - v0.3.5.2: Louder timer signals and extended volume slider; device verification pending. Cardio PRs next.
+
+- v0.3.6: Cardio PRs implemented; device testing pending.

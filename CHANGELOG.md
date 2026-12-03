@@ -117,3 +117,6 @@
 
 ## v0.3.5.2 – The Loud Potato
 - Extend signal gain to 200% (twice previous maximum amplitude); higher cue frequencies for music audibility. Preserve saved volume and ambient audio mode. Device testing pending.
+
+## v0.3.6 – THE SPEEDY POTATO
+- Main-part cardio records, dynamic Pareto comparisons, outdoor adventure metrics, phase-tagged segments. Legacy ambiguous metrics excluded from new performance comparisons.
