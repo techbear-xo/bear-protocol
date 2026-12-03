@@ -1,3 +1,6 @@
+## v0.3.4.1 – The Well-Groomed Bunny
+- Distinct Free Training icon, inline exercise stars and filters, favorite naming dialog, favorite-only workout list, template header stars and workshop indicators. Corrected release label and cache version. Device testing pending.
+
 ## v0.3.4 – The Unsupervised Bunny
 - Daily Rituals section aligned and moved above Daily Adventures.
 - Free strength and endurance sessions; exercise and workout favorites; free sessions do not complete planned quests. Existing storage key retained. Device testing pending.
