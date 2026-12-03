@@ -1,3 +1,10 @@
+## v0.3.2.3 – The Polished Potato
+- Compact editable cardio segments with minutes/seconds; remove duplicate segment editor.
+- Activity-specific completion summaries, readable metrics, optional average/max heart rate.
+- Completed daily mission messages, compact add-set button, alphabetical exercise selection.
+- New regular workouts award 50 XP; historical rewards unchanged.
+- Existing storage key retained; device testing pending.
+
 # Changelog
 ## v0.2.2 – The Potato Polish
 - Align date and duration inputs; compact rest timer panel.
