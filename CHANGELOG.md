@@ -1,3 +1,6 @@
+## v0.3.6.1 – The Punctual Potato
+- HH:MM:SS for logged durations and duration PRs; legacy MM:SS input accepted. Date/duration alignment and duplicate PR subtitle corrected. Storage and PR logic unchanged.
+
 ## v0.3.4.1 – The Well-Groomed Bunny
 - Distinct Free Training icon, inline exercise stars and filters, favorite naming dialog, favorite-only workout list, template header stars and workshop indicators. Corrected release label and cache version. Device testing pending.
 
