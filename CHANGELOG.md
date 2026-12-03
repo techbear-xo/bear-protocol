@@ -80,3 +80,8 @@
 - Unified native checkbox styling, equal workout action buttons and trash icon.
 - Reset targets on tracking-type changes; allow permanent swaps across tracking types.
 - Compare history by exercise and target, without merging duplicate slots.
+
+## v0.3.2.7 – The Minimalist Potato
+- Simplified duration labels; mission-style daily challenges in Base Camp only.
+- Uniform 44px play and swap icon buttons with accessible labels.
+- Training logic and storage unchanged; device testing pending.

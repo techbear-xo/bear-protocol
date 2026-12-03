@@ -21,3 +21,8 @@ Bear/Bunny identities, attributes, skill trees, achievements, Academy, bosses, s
 - Existing history, PR evaluation and storage key retained. Device testing pending.
 
 - v0.3.2.6: checkbox, action button, exercise swap and progression comparability fixes; iOS validation pending.
+
+## v0.3.2.7 – The Minimalist Potato
+- Simplified duration labels; mission-style daily challenges in Base Camp only.
+- Uniform 44px play and swap icon buttons with accessible labels.
+- Training logic and storage unchanged; device testing pending.
