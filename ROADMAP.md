@@ -33,3 +33,8 @@ Bear/Bunny identities, attributes, skill trees, achievements, Academy, bosses, s
 - Calendar week derived from local Monday; overview refreshes after date change when idle. Historical logs and XP unchanged.
 - Remove redundant main-phase duration unit label.
 - Existing storage key retained; iOS device testing pending.
+
+## v0.3.2.9 – The Potato Beetle
+- Scope noninteractive completion styling to status icons, not the Quest Complete screen.
+- Preserve selected weekly quest date separately from actual training date; legacy logs use actual date.
+- Device verification pending.
