@@ -1,3 +1,6 @@
+## v0.3.3 – The Ritual Potato
+- 18 ritual presets, editable standard and custom rituals, weekday scheduling, icon selection, activation and deactivation. Existing ritual IDs and history retained. Device testing pending.
+
 ## v0.3.2.3 – The Polished Potato
 - Compact editable cardio segments with minutes/seconds; remove duplicate segment editor.
 - Activity-specific completion summaries, readable metrics, optional average/max heart rate.

@@ -1,3 +1,6 @@
+## v0.3.3 – The Ritual Potato
+- 18 ritual presets, editable standard and custom rituals, weekday scheduling, icon selection, activation and deactivation. Existing ritual IDs and history retained. Device testing pending.
+
 # BEAR PROTOCOL
 ## v0.3.2.3 – The Polished Potato
 Device testing pending.
