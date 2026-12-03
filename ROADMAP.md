@@ -14,3 +14,8 @@ Bear/Bunny identities, attributes, skill trees, achievements, Academy, bosses, s
 
 ### v0.3.2.4
 - Navigation, duration display, daily XP cap and engine qualification feedback: implementation ready for device testing.
+
+## v0.3.2.5 – The Unchained Potato
+- Unified round checkboxes; removed redundant navigation buttons.
+- Searchable exercise picker, in-app replacement confirmation, session-only exercise additions and removals.
+- Existing history, PR evaluation and storage key retained. Device testing pending.

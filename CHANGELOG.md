@@ -70,3 +70,8 @@
 - Daily reward cap per training kind; existing rewards retained.
 - Engine qualification feedback and comparison by training parameters rather than raw configuration serialization.
 - Native ritual prompts and confirmation dialogs retained pending ritual update and device testing.
+
+## v0.3.2.5 – The Unchained Potato
+- Unified round checkboxes; removed redundant navigation buttons.
+- Searchable exercise picker, in-app replacement confirmation, session-only exercise additions and removals.
+- Existing history, PR evaluation and storage key retained. Device testing pending.
