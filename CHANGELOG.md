@@ -85,3 +85,10 @@
 - Simplified duration labels; mission-style daily challenges in Base Camp only.
 - Uniform 44px play and swap icon buttons with accessible labels.
 - Training logic and storage unchanged; device testing pending.
+
+
+## v0.3.2.8 – The Final Polish
+- Date-specific completed status for scheduled workouts and challenges; noninteractive round checkmarks.
+- Calendar week derived from local Monday; overview refreshes after date change when idle. Historical logs and XP unchanged.
+- Remove redundant main-phase duration unit label.
+- Existing storage key retained; iOS device testing pending.
