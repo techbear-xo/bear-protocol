@@ -107,3 +107,6 @@
 - Scope noninteractive completion styling to status icons, not the Quest Complete screen.
 - Preserve selected weekly quest date separately from actual training date; legacy logs use actual date.
 - Device verification pending.
+
+## v0.3.5 – The Ticking Potato
+- Timer sounds, circular cardio/challenge countdowns, configurable preparation and circuit transitions, optional screen wake lock. Cardio PRs deferred.

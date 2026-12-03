@@ -48,3 +48,5 @@ Bear/Bunny identities, attributes, skill trees, achievements, Academy, bosses, s
 - Scope noninteractive completion styling to status icons, not the Quest Complete screen.
 - Preserve selected weekly quest date separately from actual training date; legacy logs use actual date.
 - Device verification pending.
+
+- v0.3.5: Timer update; device testing pending. Cardio PRs next.
