@@ -19,3 +19,5 @@ Bear/Bunny identities, attributes, skill trees, achievements, Academy, bosses, s
 - Unified round checkboxes; removed redundant navigation buttons.
 - Searchable exercise picker, in-app replacement confirmation, session-only exercise additions and removals.
 - Existing history, PR evaluation and storage key retained. Device testing pending.
+
+- v0.3.2.6: checkbox, action button, exercise swap and progression comparability fixes; iOS validation pending.

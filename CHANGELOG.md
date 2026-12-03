@@ -75,3 +75,8 @@
 - Unified round checkboxes; removed redundant navigation buttons.
 - Searchable exercise picker, in-app replacement confirmation, session-only exercise additions and removals.
 - Existing history, PR evaluation and storage key retained. Device testing pending.
+
+## v0.3.2.6 – The Immortal Checkbox
+- Unified native checkbox styling, equal workout action buttons and trash icon.
+- Reset targets on tracking-type changes; allow permanent swaps across tracking types.
+- Compare history by exercise and target, without merging duplicate slots.
