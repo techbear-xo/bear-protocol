@@ -1,3 +1,9 @@
+## v0.4.3 – The Chaotic Potato
+- Chipper, Free Movement, bilateral side expansion and mixed EMOM intervals.
+- Wild Card metadata and opt-in random pool flag.
+- Strength timer icons and Academy delete icon.
+- Random selection and 21 presets reserved for v0.4.4. Device testing pending.
+
 ## v0.4.2.1 – The Polished Potato
 - Academy icon timer controls, contrasting borderless exercise cards, primary Start Practice action.
 - Separate active quest resume card and management mode reset on navigation.
