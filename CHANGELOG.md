@@ -180,3 +180,7 @@
 - Historical activity editor, notes, date and recorded metrics; daily mood and ritual editor.
 - Sticky Chronicles navigation; guarded local undo; chronological PR recalculation and date-change reward recalculation.
 - Achievement revalidation and permanent template deletion planned; preserve historical records.
+
+## v0.5.1.0.2 — THE STUBBORN POTATO
+- Compact live strength tracker, historical strength editor, completed sets only, summary correction.
+- Engine, Challenge and Academy editors remain pending.
