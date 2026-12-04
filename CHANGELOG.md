@@ -1,3 +1,9 @@
+## v0.4.4.1 – THE ORGANIZED POTATO
+- Collapsed Wild Card settings and alphabetical, collapsible challenge categories in both modes.
+- Uncategorized fallback, no empty categories, natural alphabetical name sorting.
+- Fold state retained during editing and filter changes, reset on fresh workshop entry.
+- No changes to training or persisted data schema.
+
 ## v0.4.3 – The Chaotic Potato
 - Chipper, Free Movement, bilateral side expansion and mixed EMOM intervals.
 - Wild Card metadata and opt-in random pool flag.
