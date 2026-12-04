@@ -1,3 +1,8 @@
+## v0.5.0 – THE ARCHIVIST POTATO
+- Chronicles navigation and read-only daily history, activity and date filters, exercise details, recorded moods and completed rituals.
+- Statistics, progress, records and trail journal are placeholders. Historical editing and deletion deferred to v0.5.1.
+- No storage schema change. Browser/device verification pending.
+
 ## v0.4.4.1 – THE ORGANIZED POTATO
 - Collapsed Wild Card settings and alphabetical, collapsible challenge categories in both modes.
 - Uncategorized fallback, no empty categories, natural alphabetical name sorting.

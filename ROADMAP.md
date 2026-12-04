@@ -1,3 +1,8 @@
+## v0.5 – THE POTATO CHRONICLES
+- v0.5.0: Daily Chronicle and navigation (device testing pending).
+- v0.5.1: historical editing, deletion, retrospective entries and recalculation.
+- v0.5.2–5: statistics, progress, records, trail journal.
+
 ## v0.4.3 – The Chaotic Potato
 - Chipper, Free Movement, bilateral side expansion and mixed EMOM intervals.
 - Wild Card metadata and opt-in random pool flag.
