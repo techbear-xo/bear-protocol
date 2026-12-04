@@ -1,3 +1,6 @@
+## v0.5.1.0.1 – THE POLISHED TIME TRAVELER
+- Full-screen historical editors, compact collapsed exercise cards, HH:MM:SS durations, active rituals plus historical completions, explicit date focus.
+
 ## v0.5.0.1 – THE TIDY ARCHIVIST
 - Collapsible daily cards; today open by default, past days closed.
 - Consistent Zurück labels and corrected release header.
