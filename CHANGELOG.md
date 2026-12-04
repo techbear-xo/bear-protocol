@@ -172,3 +172,8 @@
 ## v0.4.4 – THE WILD POTATO
 - 21 Wild Cards, random pool filters, weekday scheduling and reroll.
 - Collapsible challenge exercise cards and movement inspiration heading.
+
+## v0.5.1 – THE TIME TRAVELING POTATO
+- Historical activity editor, notes, date and recorded metrics; daily mood and ritual editor.
+- Sticky Chronicles navigation; guarded local undo; chronological PR recalculation and date-change reward recalculation.
+- Achievement revalidation and permanent template deletion planned; preserve historical records.
