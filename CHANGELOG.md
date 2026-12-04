@@ -1,3 +1,8 @@
+## v0.4.1.1 – The Tidy Potato
+- Hide empty Academy groups, compact course cards, distinguish skill and mobility icons.
+- Seven-column schedule, direct stage selector, MM:SS preview durations.
+- Collapsible course sections and exercise editors; compact numeric fields. Existing course data and practice availability unchanged.
+
 ## v0.4.1 – The Scholarly Potato
 - Academy course collection, editable routines and stages, enrollment, pause, archive, individual scheduling and Side Quest integration. Practice execution and mastery recording follow in v0.4.2.
 
