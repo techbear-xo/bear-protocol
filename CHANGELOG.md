@@ -1,3 +1,6 @@
+## v0.5.1.0.7 – The Summary Potato
+- Compact Engine Summary groups, live progression criteria, readable notes and back label.
+
 ## v0.5.1.0.1 – THE POLISHED TIME TRAVELER
 - Full-screen historical editors, compact collapsed exercise cards, HH:MM:SS durations, active rituals plus historical completions, explicit date focus.
 
