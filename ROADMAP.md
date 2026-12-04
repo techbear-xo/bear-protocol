@@ -15,7 +15,7 @@ Device testing pending.
 - v0.3.3 Ritual Potato: ritual library and editing.
 - v0.3.4 Unsupervised Bunny: free training and favourites.
 - v0.3.5 Ticking Potato: timers and cardio PRs.
-- v0.4 Playful Potato: editable Playground.
+- v0.4 Playful Potato: Side Quests, Academy, Wild Cards, Chipper and Free Movement.
 - v0.5 Potato Chronicles: editing, retrospective logs, notes, statistics.
 - v0.6 Protect the Potato: draft recovery, backup, export, offline and migration.
 - v0.9 Great Potato Trial: feature freeze and device/field tests.
