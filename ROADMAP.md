@@ -1,3 +1,6 @@
+## v0.4.1 – The Scholarly Potato
+- Course management and planning implemented; practice execution next in v0.4.2.
+
 ## v0.3.4.1 – The Well-Groomed Bunny
 - Distinct Free Training icon, inline exercise stars and filters, favorite naming dialog, favorite-only workout list, template header stars and workshop indicators. Corrected release label and cache version. Device testing pending.
 

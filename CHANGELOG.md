@@ -1,3 +1,6 @@
+## v0.4.1 – The Scholarly Potato
+- Academy course collection, editable routines and stages, enrollment, pause, archive, individual scheduling and Side Quest integration. Practice execution and mastery recording follow in v0.4.2.
+
 ## v0.4.0 – The Playful Potato · Side Quest Foundation
 - Rename Today’s Challenges to Today’s Side Quests; label weekly side quests.
 - Retire Playground from active template and planning menus; migrate legacy plan slots to Rest Day while retaining templates, logs and drafts.
