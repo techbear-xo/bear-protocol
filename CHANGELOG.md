@@ -187,3 +187,6 @@
 
 ## v0.5.1.0.3 – THE TIDY POTATO
 - Larger workout notes, standalone historical exercise picker, compact Chronicle edit controls and return scroll restoration.
+
+## v0.5.1.0.4
+- Engine template simplification, phase timing and interval summary.
