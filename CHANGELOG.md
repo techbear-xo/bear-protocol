@@ -137,3 +137,7 @@
 
 ## v0.3.6 – THE SPEEDY POTATO
 - Main-part cardio records, dynamic Pareto comparisons, outdoor adventure metrics, phase-tagged segments. Legacy ambiguous metrics excluded from new performance comparisons.
+
+## v0.4.2 – THE PRACTICING POTATO
+- Academy practice with manual countdowns, attempts, rest timers, unilateral steps, XP, mastery and graduation.
+- Academy history and scheduled completion; remove nested exercise frame.
