@@ -207,3 +207,7 @@
 ## v0.5.1.0.9 – THE TIDY POTATO
 - Compact template workshop, top create action, separate archive, template management and permanent deletion preserving logs.
 - Strength details card and compact slot trash icons.
+
+## v0.5.1.0.10 – THE TIDY POTATO (polish)
+- Right-align template edit icons, equalize slot controls and management typography, add spacing after create action.
+- Presentation only; no training or storage logic changes.
