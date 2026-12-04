@@ -152,3 +152,7 @@
 ## v0.4.2 – THE PRACTICING POTATO
 - Academy practice with manual countdowns, attempts, rest timers, unilateral steps, XP, mastery and graduation.
 - Academy history and scheduled completion; remove nested exercise frame.
+
+## v0.4.4 – THE WILD POTATO
+- 21 Wild Cards, random pool filters, weekday scheduling and reroll.
+- Collapsible challenge exercise cards and movement inspiration heading.
