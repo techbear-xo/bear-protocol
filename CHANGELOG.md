@@ -1,3 +1,8 @@
+## v0.4.2.1 – The Polished Potato
+- Academy icon timer controls, contrasting borderless exercise cards, primary Start Practice action.
+- Separate active quest resume card and management mode reset on navigation.
+- Device verification pending.
+
 ## v0.4.1.1 – The Tidy Potato
 - Hide empty Academy groups, compact course cards, distinguish skill and mobility icons.
 - Seven-column schedule, direct stage selector, MM:SS preview durations.

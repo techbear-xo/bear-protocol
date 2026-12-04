@@ -1,3 +1,8 @@
+## v0.4.2.1 – The Polished Potato
+- Academy icon timer controls, contrasting borderless exercise cards, primary Start Practice action.
+- Separate active quest resume card and management mode reset on navigation.
+- Device verification pending.
+
 ## v0.4.1 – The Scholarly Potato
 - Course management and planning implemented; practice execution next in v0.4.2.
 
