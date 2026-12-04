@@ -1,3 +1,8 @@
+## v0.5.0.1 – THE TIDY ARCHIVIST
+- Collapsible daily cards; today open by default, past days closed.
+- Consistent Zurück labels and corrected release header.
+- No persisted data changes.
+
 ## v0.5.0 – THE ARCHIVIST POTATO
 - Chronicles navigation and read-only daily history, activity and date filters, exercise details, recorded moods and completed rituals.
 - Statistics, progress, records and trail journal are placeholders. Historical editing and deletion deferred to v0.5.1.
