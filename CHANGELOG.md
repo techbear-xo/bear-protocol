@@ -184,3 +184,6 @@
 ## v0.5.1.0.2 — THE STUBBORN POTATO
 - Compact live strength tracker, historical strength editor, completed sets only, summary correction.
 - Engine, Challenge and Academy editors remain pending.
+
+## v0.5.1.0.3 – THE TIDY POTATO
+- Larger workout notes, standalone historical exercise picker, compact Chronicle edit controls and return scroll restoration.
