@@ -194,3 +194,6 @@
 ## v0.5.1.0.5 – The Polished Engine
 - Engine template phase cards, live duration preview, localized progression controls and two-column timer totals.
 - Recovery RPE stored as guidance; existing overall RPE progression rule retained.
+
+## v0.5.1.0.6 – The Spacious Potato
+- Add missing scoped Engine layout CSS; no training logic changes.
