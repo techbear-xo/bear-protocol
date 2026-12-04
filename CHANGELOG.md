@@ -1,3 +1,6 @@
+## v0.5.1.0.8 – THE HARMONIOUS POTATO
+- Engine Summary: disabled hidden placeholder, distinct performance and heart icons, consistent scoped spacing.
+
 ## v0.5.1.0.7 – The Summary Potato
 - Compact Engine Summary groups, live progression criteria, readable notes and back label.
 
