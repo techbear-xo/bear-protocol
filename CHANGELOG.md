@@ -203,3 +203,7 @@
 
 ## v0.5.1.0.6 – The Spacious Potato
 - Add missing scoped Engine layout CSS; no training logic changes.
+
+## v0.5.1.0.9 – THE TIDY POTATO
+- Compact template workshop, top create action, separate archive, template management and permanent deletion preserving logs.
+- Strength details card and compact slot trash icons.
