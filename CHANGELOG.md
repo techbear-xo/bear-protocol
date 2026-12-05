@@ -237,3 +237,7 @@
 
 ## v0.5.1.1.1 – THE ELEGANT TIME TRAVELLER
 - Historical activity entry uses full-page forms with compact Engine Summary groups and paired fields. Existing save logic retained.
+
+## v0.5.1.2 – THE RESPONSIBLE POTATO
+- Shared historical entry/edit forms, deletion with confirmation, round cards, historical mood/ritual entry and mastery reconciliation.
+- Browser regression tests pending; detailed interval editing and future achievements not implemented.
