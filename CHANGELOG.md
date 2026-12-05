@@ -300,3 +300,6 @@
 ## v0.5.2.5 – THE RHYTHM OF THE BEAR
 - Rhythm statistics: calendar, moods, rituals and activity days.
 - Big Picture: count/duration distribution.
+
+## v0.6.3 – THE SPREADSHEET POTATO
+- Offline XLSX export with 11 sheets, typed dates and durations, filters and frozen headers. JSON backup unchanged.
