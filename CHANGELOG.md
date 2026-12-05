@@ -306,3 +306,6 @@
 
 ## v0.7.1 – The Awakening
 - Derived attribute ledger, Mastery page, Base Camp and completion AP, challenge allocation. Planned rest recorded prospectively only.
+
+## v0.7.1.1 – THE COMPACT POTATO
+- Scoped attribute grid, icon sizes, Mastery cards and reward layout; distinct wind and tree icons. AP logic unchanged.
