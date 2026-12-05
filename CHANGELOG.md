@@ -258,3 +258,8 @@
 - Statistics navigation and Big Picture with date filters, recorded duration, work volume, PR count and activity distribution.
 - Explicit notice when historical editing is blocked by an active workout.
 - Other analytics sections reserved for subsequent releases.
+
+## v0.5.2.1 – THE IRON ACCOUNTANT
+- Strength statistics, exercise history, adaptive chart axes, Epley estimated 1RM and repetition bests.
+- Separate ISO date keys and German display dates.
+- Volume retains recorded weight convention; no historical guessing.
