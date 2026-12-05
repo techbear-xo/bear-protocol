@@ -234,3 +234,6 @@
 - Strength editor reuse, category-specific historical forms, chronological PR and daily XP recalculation.
 - Chronicle settings icon aligned right.
 - Historical interval segment details and full UI regression testing remain open.
+
+## v0.5.1.1.1 – THE ELEGANT TIME TRAVELLER
+- Historical activity entry uses full-page forms with compact Engine Summary groups and paired fields. Existing save logic retained.
