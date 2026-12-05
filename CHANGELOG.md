@@ -321,3 +321,6 @@
 - Nine initial count-based achievements derived from dated historical evidence; corrections revoke unsupported awards. No XP/AP bonuses.
 - Hidden Grove placeholder; full catalog, secret achievements, mountains, bosses and animations follow. Skill nodes removed from roadmap; Mastery retained.
 - Syntax and synthetic ledger tests passed; iPhone UI testing pending.
+
+## v0.8.1.1 – THE FANCY COLLECTOR
+Hall of Fame in Chronicles; responsive badge grid, rarity colors, compact details and category progress. Achievement calculation unchanged.
