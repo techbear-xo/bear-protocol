@@ -1,3 +1,8 @@
+## v0.5.1.2.1 – THE FORGIVING POTATO
+- Recalculate daily XP after undo.
+- Compact retrospective challenge rows and single chevron.
+- Sage keyboard focus outline. Existing empty-day rules retained.
+
 ## v0.5.1.0.14 – THE ROAMING POTATO
 - Shared Adventure stopwatch, pause/resume, frozen summary duration, optional outdoor metrics and movement inspiration.
 - Existing history and storage key retained.
