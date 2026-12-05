@@ -1,3 +1,6 @@
+## v0.8.3.1 – THE ELEGANT MOUNTAINEER
+- Full-width inline summit details, compact independent cards, rounded progress bars and consistent spacing. Expedition logic unchanged.
+
 ## v0.8.3 – THE SUMMIT BEAR
 - Grand Expedition: eleven sequential summits, derived history, shared treadmill elevation, inline SVG artwork.
 
