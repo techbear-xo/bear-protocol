@@ -1,3 +1,6 @@
+## v0.5.2.0.1 – THE STYLISH NERD
+- Big Picture: responsive KPI grid, spaced labels, existing performance/trophy icons, German date display, compact ring and aligned color legend with percentages. Statistics and storage logic unchanged.
+
 ## v0.5.1.2.2 – THE ACCOUNTING POTATO
 - Unified XP ledger, historical migration, daily caps, consistent completion display. Legacy Playground counts as Challenge. Unknown activity types earn zero. Previous undo snapshot cleared on migration/import.
 - Historical challenge rounds use shared performance row styles and separate cards.
