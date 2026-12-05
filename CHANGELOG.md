@@ -272,3 +272,6 @@
 - Strength statistics, exercise history, adaptive chart axes, Epley estimated 1RM and repetition bests.
 - Separate ISO date keys and German display dates.
 - Volume retains recorded weight convention; no historical guessing.
+
+## v0.5.2.3 – THE CURIOUS BEAR
+- Academy statistics, course and stage analytics, paginated history, cardio icons.
