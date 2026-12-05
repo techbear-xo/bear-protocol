@@ -1,3 +1,8 @@
+## v0.6.1 – THE SAFE POTATO
+- Full JSON export with backward-compatible top-level data, format/version metadata and timestamped filename. Local export initiation status and seven-day reminder.
+- Remove redundant Chronicles placeholders; retain all statistics and PR logic.
+- Restore validation unchanged; browser/device testing pending.
+
 ## v0.5.2.5.2 – THE TIMEKEEPING POTATO
 - Responsive 90-day heatmap and clickable monthly overview for longer periods. Exclude pre-recording days from rhythm statistics.
 

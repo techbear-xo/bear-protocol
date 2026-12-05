@@ -1,7 +1,13 @@
+## v0.6 – PROTECT THE POTATO
+- v0.6.1: full JSON export, metadata, export status and seven-day reminder.
+- v0.6.2: restore validation and recovery.
+- v0.6.3: spreadsheet export.
+- v0.6.4: offline robustness and draft recovery.
+
 ## v0.5 – THE POTATO CHRONICLES
 - v0.5.0: Daily Chronicle and navigation (device testing pending).
 - v0.5.1: historical editing, deletion, retrospective entries and recalculation.
-- v0.5.2–5: statistics, progress, records, trail journal.
+- v0.5.2: statistics completed; Path of Progress and Personal Records integrated into Bear in Numbers. Redundant menu entries removed in v0.6.1. Trail Journal deferred to The Far, Far Wilderness.
 
 ## v0.4.3 – The Chaotic Potato
 - Chipper, Free Movement, bilateral side expansion and mixed EMOM intervals.
