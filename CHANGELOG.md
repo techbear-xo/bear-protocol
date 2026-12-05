@@ -250,3 +250,8 @@
 ## v0.5.1.2 – THE RESPONSIBLE POTATO
 - Shared historical entry/edit forms, deletion with confirmation, round cards, historical mood/ritual entry and mastery reconciliation.
 - Browser regression tests pending; detailed interval editing and future achievements not implemented.
+
+## v0.5.2.0 – The Nerdy Potato
+- Statistics navigation and Big Picture with date filters, recorded duration, work volume, PR count and activity distribution.
+- Explicit notice when historical editing is blocked by an active workout.
+- Other analytics sections reserved for subsequent releases.
