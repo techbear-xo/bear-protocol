@@ -1,3 +1,6 @@
+## v0.5.2.5.2 – THE TIMEKEEPING POTATO
+- Responsive 90-day heatmap and clickable monthly overview for longer periods. Exclude pre-recording days from rhythm statistics.
+
 ## v0.5.2.5.1 – THE ORDERLY BEAR
 - Add missing calendar, heatmap, legend and rhythm bar styles. No changes to data or calculations.
 
