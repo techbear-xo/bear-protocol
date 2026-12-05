@@ -1,3 +1,8 @@
+## v0.8.2.2 – THE MYSTERIOUS POTATO
+- Expanded mystery and hidden collection; no spoilers.
+- Inline achievement details, preserved expanded groups and mystery label after unlock.
+- Existing achievement definitions unchanged.
+
 ## v0.8.2.1 – THE POLISHED TREASURE
 - Hall of Fame: spaced rounded progress bars, monochrome category icons, transparent badge cards, aligned group headers with chevrons.
 - Locked Mystery badges show a purple question mark and Undiscovered; no progress bar in their details.
