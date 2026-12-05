@@ -1,3 +1,7 @@
+## v0.5.1.2.2 – THE ACCOUNTING POTATO
+- Unified XP ledger, historical migration, daily caps, consistent completion display. Legacy Playground counts as Challenge. Unknown activity types earn zero. Previous undo snapshot cleared on migration/import.
+- Historical challenge rounds use shared performance row styles and separate cards.
+
 ## v0.5.1.2.1 – THE FORGIVING POTATO
 - Recalculate daily XP after undo.
 - Compact retrospective challenge rows and single chevron.
