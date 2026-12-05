@@ -312,3 +312,6 @@
 
 ## v0.7.1.2 — THE ACTUALLY COMPACT POTATO
 - Insert missing AP CSS in actual style element; compact grid, cards, rewards and editor. No AP logic changes.
+
+## v0.7.1.3 – THE REFINED POTATO
+- Mastery: icons without dark backgrounds, sticky back button, distinct branch icon. AP logic unchanged.
