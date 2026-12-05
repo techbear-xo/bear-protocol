@@ -1,3 +1,6 @@
+## v0.8.2.3 – THE DISCREET POTATO
+- Spoiler-free thematic mystery groups. Corrected catalog argument alignment; metrics and targets unchanged.
+
 ## v0.8.2.2 – THE MYSTERIOUS POTATO
 - Expanded mystery and hidden collection; no spoilers.
 - Inline achievement details, preserved expanded groups and mystery label after unlock.

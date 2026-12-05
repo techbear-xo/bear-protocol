@@ -89,6 +89,7 @@ Revalidate earned achievements against corrected evidence; inactivity never revo
 - v0.7 Mastery: attributes and AP retained; redundant skill nodes dropped.
 - v0.8.1 The Collector: achievement foundation and initial catalog.
 - v0.8.2 The Decorated Potato: full catalog.
+- v0.8.2.3 The Discreet Potato: spoiler-free mystery grouping.
 - v0.8.3 The Summit Bear: Mountain Collection.
 - v0.8.4 The Bärserker: Boss Battles.
 - v0.8.5 The Glorious Potato: unlock animations, titles and secrets.
