@@ -1,3 +1,7 @@
+## v0.6.2 – THE RESILIENT POTATO
+- Backup validation, preview, confirmation and local recovery snapshot.
+- Reject unsupported newer formats; normalize legacy XP and side quests.
+
 ## v0.6.1 – THE SAFE POTATO
 - Full JSON export with backward-compatible top-level data, format/version metadata and timestamped filename. Local export initiation status and seven-day reminder.
 - Remove redundant Chronicles placeholders; retain all statistics and PR logic.
