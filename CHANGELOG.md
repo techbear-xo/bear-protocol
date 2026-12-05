@@ -1,3 +1,7 @@
+## v0.5.2.2 – THE LIVING ENGINE
+- Cardio overview, duration bars, device/format analytics and collapsed history.
+- Rounded volume display and removed bar labels; stored data unchanged.
+
 ## v0.5.2.1.1 – THE POLISHED ACCOUNTANT
 - Consistent KPI icons and number formatting, scoped card spacing, compact e1RM display.
 - Volume bars with zero baseline and adaptive day/week/month/year buckets; single-point line labels.
