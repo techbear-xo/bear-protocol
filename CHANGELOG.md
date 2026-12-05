@@ -315,3 +315,9 @@
 
 ## v0.7.1.3 – THE REFINED POTATO
 - Mastery: icons without dark backgrounds, sticky back button, distinct branch icon. AP logic unchanged.
+
+## v0.8.1 – THE COLLECTOR
+- Hall of Fame in Base Camp, nine categories, reusable rarity-colored badge grid and detail view.
+- Nine initial count-based achievements derived from dated historical evidence; corrections revoke unsupported awards. No XP/AP bonuses.
+- Hidden Grove placeholder; full catalog, secret achievements, mountains, bosses and animations follow. Skill nodes removed from roadmap; Mastery retained.
+- Syntax and synthetic ledger tests passed; iPhone UI testing pending.

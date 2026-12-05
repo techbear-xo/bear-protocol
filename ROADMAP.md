@@ -84,3 +84,12 @@ Bear/Bunny identities, attributes, skill trees, achievements, Academy, bosses, s
 
 ### Historical corrections
 Revalidate earned achievements against corrected evidence; inactivity never revokes valid awards. v0.5.1.2: permanent template deletion without deleting historical logs.
+
+## Road to v1.0 – revised
+- v0.7 Mastery: attributes and AP retained; redundant skill nodes dropped.
+- v0.8.1 The Collector: achievement foundation and initial catalog.
+- v0.8.2 The Decorated Potato: full catalog.
+- v0.8.3 The Summit Bear: Mountain Collection.
+- v0.8.4 The Bärserker: Boss Battles.
+- v0.8.5 The Glorious Potato: unlock animations, titles and secrets.
+- v0.9 The Great Potato Trial; v1.0 Into the Wild.
