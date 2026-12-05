@@ -1,3 +1,6 @@
+## v0.5.2.4 – INTO THE WILD
+- Adventure overview, distribution, trends, filtered analytics, best adventures and paginated history. Academy icons corrected.
+
 ## v0.5.2.2 – THE LIVING ENGINE
 - Cardio overview, duration bars, device/format analytics and collapsed history.
 - Rounded volume display and removed bar labels; stored data unchanged.
