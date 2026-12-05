@@ -1,3 +1,9 @@
+## v0.5.2.5.1 – THE ORDERLY BEAR
+- Add missing calendar, heatmap, legend and rhythm bar styles. No changes to data or calculations.
+
+## v0.5.2.5 – THE RHYTHM OF THE BEAR
+- Rhythm calendar, moods, rituals and Big Picture count/duration switch.
+
 ## v0.5.2.4 – INTO THE WILD
 - Adventure overview, distribution, trends, filtered analytics, best adventures and paginated history. Academy icons corrected.
 
