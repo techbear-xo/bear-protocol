@@ -1,3 +1,7 @@
+## v0.5.1.0.14 – THE ROAMING POTATO
+- Shared Adventure stopwatch, pause/resume, frozen summary duration, optional outdoor metrics and movement inspiration.
+- Existing history and storage key retained.
+
 ## v0.5.1.0.8 – THE HARMONIOUS POTATO
 - Engine Summary: disabled hidden placeholder, distinct performance and heart icons, consistent scoped spacing.
 
