@@ -1,3 +1,8 @@
+## v0.5.2.1.1 – THE POLISHED ACCOUNTANT
+- Consistent KPI icons and number formatting, scoped card spacing, compact e1RM display.
+- Volume bars with zero baseline and adaptive day/week/month/year buckets; single-point line labels.
+- Collapsed history and individual sessions.
+
 ## v0.5.2.0.1 – THE STYLISH NERD
 - Big Picture: responsive KPI grid, spaced labels, existing performance/trophy icons, German date display, compact ring and aligned color legend with percentages. Statistics and storage logic unchanged.
 
