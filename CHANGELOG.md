@@ -228,3 +228,9 @@
 
 ## v0.5.1.0.13 – THE REFINED SCHOLAR
 - Academy archive, skill window layout, manual arrow navigation, Force-style rest controls, frozen completion duration, compact completion cards and consistent timer formatting.
+
+## v0.5.1.1 — The Time Travelling Potato
+- Historical activity entry from Daily Chronicle, template selection including archived templates, no live timers.
+- Strength editor reuse, category-specific historical forms, chronological PR and daily XP recalculation.
+- Chronicle settings icon aligned right.
+- Historical interval segment details and full UI regression testing remain open.
