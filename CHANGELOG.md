@@ -217,3 +217,7 @@
 - Shared Engine timer totals and challenge-specific phase labels and colors.
 - Challenge summary with Training and Performance icons, visible confirmation controls and collapsible round cards.
 - Browser/device validation pending; JavaScript syntax checked.
+
+## v0.5.1.0.12 – THE ELEGANT SCHOLAR
+- Academy management, compact builder, course detail cards and circular practice timer.
+- Manual transitions and existing mastery logic retained.
