@@ -1,3 +1,6 @@
+## v0.8.3 – THE SUMMIT BEAR
+- Grand Expedition: eleven sequential summits, derived history, shared treadmill elevation, inline SVG artwork.
+
 ## v0.8.2.3 – THE DISCREET POTATO
 - Spoiler-free thematic mystery groups. Corrected catalog argument alignment; metrics and targets unchanged.
 
