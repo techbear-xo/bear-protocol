@@ -211,3 +211,9 @@
 ## v0.5.1.0.10 – THE TIDY POTATO (polish)
 - Right-align template edit icons, equalize slot controls and management typography, add spacing after create action.
 - Presentation only; no training or storage logic changes.
+
+## v0.5.1.0.11 – THE CONSISTENT POTATO
+- Compact challenge workshop management, archive and permanent deletion (historical logs retained).
+- Shared Engine timer totals and challenge-specific phase labels and colors.
+- Challenge summary with Training and Performance icons, visible confirmation controls and collapsible round cards.
+- Browser/device validation pending; JavaScript syntax checked.
