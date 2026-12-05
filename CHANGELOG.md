@@ -303,3 +303,6 @@
 
 ## v0.6.3 – THE SPREADSHEET POTATO
 - Offline XLSX export with 11 sheets, typed dates and durations, filters and frozen headers. JSON backup unchanged.
+
+## v0.7.1 – The Awakening
+- Derived attribute ledger, Mastery page, Base Camp and completion AP, challenge allocation. Planned rest recorded prospectively only.
