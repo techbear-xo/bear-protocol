@@ -324,3 +324,6 @@
 
 ## v0.8.1.1 – THE FANCY COLLECTOR
 Hall of Fame in Chronicles; responsive badge grid, rarity colors, compact details and category progress. Achievement calculation unchanged.
+
+## v0.8.2 – THE TREASURE KEEPER
+Expanded achievement collection, grouped badges, discovery visibility and category icon styling. Spoiler-free.
