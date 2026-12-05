@@ -1,3 +1,8 @@
+## v0.8.2.1 – THE POLISHED TREASURE
+- Hall of Fame: spaced rounded progress bars, monochrome category icons, transparent badge cards, aligned group headers with chevrons.
+- Locked Mystery badges show a purple question mark and Undiscovered; no progress bar in their details.
+- No changes to achievement rules or stored training data.
+
 ## v0.6.2 – THE RESILIENT POTATO
 - Backup validation, preview, confirmation and local recovery snapshot.
 - Reject unsupported newer formats; normalize legacy XP and side quests.
