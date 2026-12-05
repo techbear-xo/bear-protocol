@@ -309,3 +309,6 @@
 
 ## v0.7.1.1 – THE COMPACT POTATO
 - Scoped attribute grid, icon sizes, Mastery cards and reward layout; distinct wind and tree icons. AP logic unchanged.
+
+## v0.7.1.2 — THE ACTUALLY COMPACT POTATO
+- Insert missing AP CSS in actual style element; compact grid, cards, rewards and editor. No AP logic changes.
