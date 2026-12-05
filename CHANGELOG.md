@@ -278,3 +278,7 @@
 
 ## v0.5.2.3 – THE CURIOUS BEAR
 - Academy statistics, course and stage analytics, paginated history, cardio icons.
+
+## v0.5.2.5 – THE RHYTHM OF THE BEAR
+- Rhythm statistics: calendar, moods, rituals and activity days.
+- Big Picture: count/duration distribution.
