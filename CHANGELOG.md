@@ -221,3 +221,6 @@
 ## v0.5.1.0.12 – THE ELEGANT SCHOLAR
 - Academy management, compact builder, course detail cards and circular practice timer.
 - Manual transitions and existing mastery logic retained.
+
+## v0.5.1.0.13 – THE REFINED SCHOLAR
+- Academy archive, skill window layout, manual arrow navigation, Force-style rest controls, frozen completion duration, compact completion cards and consistent timer formatting.
