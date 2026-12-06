@@ -1,3 +1,7 @@
+## v0.9.0 – THE GREAT POTATO TRIAL
+- Feature freeze active. Base Camp and Training first polish package: BC-01–BC-10 / TR-01–TR-11 implemented; targeted simulated-browser checks passed, iPhone acceptance pending.
+- Planned next: v0.9.1 Chronicles, Statistics, Hall of Fame and The Journey; v0.9.2 Mastery, Academy and Settings; v0.9.3 data integrity, offline and regression; v0.9.9 release candidate; v1.0 INTO THE WILD. Version split may be adjusted after testing. No new gameplay features before v1.0.
+
 ## v0.8.6.2 – THE GREAT THAW · Artwork hotfix
 - Corrected seasonal artwork mapping and removed residual filters. Device acceptance pending; next v0.9 feature freeze.
 
