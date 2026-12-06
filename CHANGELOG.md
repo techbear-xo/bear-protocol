@@ -1,3 +1,9 @@
+## v0.8.6 – THE EVERCHANGING WOODS
+- Base Camp now follows the meteorological seasons automatically: spring (Mar–May), summer (Jun–Aug), autumn (Sep–Nov) and winter (Dec–Feb). The same cabin remains in place, while the atmosphere changes with season-specific visual treatment, labels and flavor text.
+- New settings section: **The Seasons of the Wilderness**. Users can keep automatic seasonal changes or manually lock Base Camp to Spring, Summer, Autumn or Winter. Manual choice only affects the Base Camp presentation and can be changed any time.
+- No gameplay or balance changes. XP, AP, achievements, quests, offline behavior and stored training data are unchanged. Backup validation now accepts the optional `cabinSeason` field. Export metadata and in-app version labels updated to 0.8.6.
+- Verification: JavaScript syntax checked. 16 Chromium assertions passed with injected HTML and simulated save behavior, covering season mapping, automatic winter detection in December, settings UI, manual autumn override, return to automatic mode, and backup validation. Cache `bear-v086`.
+
 ## v0.8.5.1 – THE FORGOTTEN SUMMIT
 - Wrap actual Engine/Challenge completion (finishSpecial) in the shared celebration transaction; previously its captured oldFinish bypassed the wrapper. Summit rewards now include the summit height. No replay of already earned summits on update.
 - 17 Chromium assertions passed with simulated storage, including successive summits via finishSpecial, no replay, and existing reward flows. JS syntax checked. Native Safari/PWA not tested. Cache bear-v0851.

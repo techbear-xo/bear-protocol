@@ -1,3 +1,7 @@
+## v0.8.6 – THE EVERCHANGING WOODS
+- Seasonal Base Camp implemented: automatic meteorological seasons plus manual override in Settings. Practical/device acceptance still pending.
+- Next: **v0.9 – THE GREAT POTATO TRIAL**. Feature freeze, real-life acceptance testing, UI harmonization sweep, regression tests, backup/offline verification and device checks.
+
 ## v0.8.5.1 – THE FORGOTTEN SUMMIT
 - Engine/Challenge celebration hook corrected; device acceptance pending. Next: v0.9 feature freeze.
 
