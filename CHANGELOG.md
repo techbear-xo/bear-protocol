@@ -1,3 +1,13 @@
+## v0.8.6.2 – THE GREAT THAW · Artwork hotfix
+- Corrected the spring, summer and autumn image assignment against the approved source artwork; preserved the original winter image byte-for-byte. Removed leftover seasonal CSS color filters. Updated release metadata and cache `bear-v0862`. Existing settings and training logic unchanged.
+
+## v0.8.6.1 – THE GREAT THAW
+- Replaced the seasonal Base Camp color-filter approach with **real season-specific cabin artwork**. Winter keeps the original snowy image; spring, summer and autumn now use their own dedicated images with the same cabin, perspective and cozy style.
+- Existing season logic and manual override remain unchanged: Base Camp still follows meteorological seasons automatically, and Settings still allow locking Spring, Summer, Autumn or Winter by hand.
+- Updated Base Camp rendering to swap the actual image file per season instead of tinting the winter scene. Offline cache now includes `cabin_spring.jpg`, `cabin_summer.jpg` and `cabin_autumn.jpg`.
+- No gameplay or balance changes. XP, AP, achievements, quests, backups and training history remain unchanged. Backup validation continues to accept the optional `cabinSeason` field.
+- Verification: JavaScript syntax checked. Browser-style regression verified season-to-file mapping, manual switching, return to automatic mode, and cache asset update. Cache `bear-v0861`.
+
 ## v0.8.6 – THE EVERCHANGING WOODS
 - Base Camp now follows the meteorological seasons automatically: spring (Mar–May), summer (Jun–Aug), autumn (Sep–Nov) and winter (Dec–Feb). The same cabin remains in place, while the atmosphere changes with season-specific visual treatment, labels and flavor text.
 - New settings section: **The Seasons of the Wilderness**. Users can keep automatic seasonal changes or manually lock Base Camp to Spring, Summer, Autumn or Winter. Manual choice only affects the Base Camp presentation and can be changed any time.

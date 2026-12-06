@@ -1,3 +1,10 @@
+## v0.8.6.2 – THE GREAT THAW · Artwork hotfix
+- Corrected seasonal artwork mapping and removed residual filters. Device acceptance pending; next v0.9 feature freeze.
+
+## v0.8.6.1 – THE GREAT THAW
+- Seasonal Cabin art corrected: real spring, summer and autumn scenes replace the former winter-filter workaround. Practical/device acceptance pending.
+- Next: **v0.9 – THE GREAT POTATO TRIAL**. Feature freeze, regression testing, polish, offline verification and real-world device acceptance.
+
 ## v0.8.6 – THE EVERCHANGING WOODS
 - Seasonal Base Camp implemented: automatic meteorological seasons plus manual override in Settings. Practical/device acceptance still pending.
 - Next: **v0.9 – THE GREAT POTATO TRIAL**. Feature freeze, real-life acceptance testing, UI harmonization sweep, regression tests, backup/offline verification and device checks.
