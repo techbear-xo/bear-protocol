@@ -1,3 +1,6 @@
+## v1.0.3 – INTO THE WILD (Strength spacing)
+- Small live strength card spacing adjustment; no gameplay or storage changes. Targeted regression checks passed; verify visually on iPhone.
+
 ## v1.0.2 – INTO THE WILD (Workout UI polish)
 - Live strength workout cards and Engine previews harmonized with the corresponding template builders; no new gameplay features. Targeted browser checks passed. Verify the two updated views on the installed iPhone PWA before continued real-world use.
 

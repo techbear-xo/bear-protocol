@@ -1,3 +1,7 @@
+## v1.0.3 – INTO THE WILD (Strength spacing)
+- Reduced the top inset of live strength cards by 6 CSS pixels at all screen widths; existing bottom inset, header content, touch targets, set table and Engine preview unchanged.
+- Only scoped CSS and release metadata changed. 35 targeted Chromium checks with simulated localStorage passed; JavaScript syntax checked. Installed iPhone PWA still requires visual acceptance.
+
 ## v1.0.2 – INTO THE WILD (Workout UI polish)
 - Live strength workout cards use compact bold exercise headings, aligned set columns, reduced vertical spacing and consistent target information (sets, rep/time/distance range, target RPE, rest). No letter markers or Essential/Wild Slot labels added. Exercise swaps, Wise Potato, prefills, set actions and automatic next-exercise behavior retained.
 - Engine preview follows the Engine Template Builder with color-coded, read-only phase cards, actual phase durations, target RPE, interval work/recovery or custom segment details, a proportional timeline and total duration. The Wise Engine remains expandable, including its existing progression action. Start Quest, Edit Template and favorites retained.
