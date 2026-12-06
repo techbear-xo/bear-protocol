@@ -1,3 +1,6 @@
+## v0.8.5.1 – THE FORGOTTEN SUMMIT
+- Engine/Challenge celebration hook corrected; device acceptance pending. Next: v0.9 feature freeze.
+
 ## v0.8.5 – THE GLORIOUS POTATO
 - Celebration System, durable reward queue, spoiler-safe achievements/titles, celebration preferences and dancing pixel bear implemented. Practical acceptance pending.
 - Next: v0.9 – THE GREAT POTATO TRIAL. Feature freeze, full UI harmonization, regression tests, data and offline verification, sound and iPhone acceptance. Pixel bear already implemented; test and polish rather than build again.

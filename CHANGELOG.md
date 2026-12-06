@@ -1,3 +1,7 @@
+## v0.8.5.1 – THE FORGOTTEN SUMMIT
+- Wrap actual Engine/Challenge completion (finishSpecial) in the shared celebration transaction; previously its captured oldFinish bypassed the wrapper. Summit rewards now include the summit height. No replay of already earned summits on update.
+- 17 Chromium assertions passed with simulated storage, including successive summits via finishSpecial, no replay, and existing reward flows. JS syntax checked. Native Safari/PWA not tested. Cache bear-v0851.
+
 ## v0.8.5 – THE GLORIOUS POTATO
 - Shared, spoiler-safe Celebration System: newly earned achievements, level/chapter changes, exclusive titles, summits with their silhouette and Summit Story, Mastery Checks and course graduation, and boss conquests (including subsequent encounter cycles). Rarity controls the intensity of the presentation. Multiple events are presented in one scrollable reward dialog with one acknowledgment/skip action. Personal records remain in Quest Complete; when combined with other new rewards, they also appear in the shared summary.
 - Original animated pixel bear on successful Quest Complete screens, including Daily Adventures and Academy. The existing failure indicator is retained for unsuccessful boss encounters (no victory animation). The bear dances for a short period and then rests; there is no blocking delay.
