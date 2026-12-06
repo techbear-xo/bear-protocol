@@ -1,6 +1,11 @@
+## v0.8.5 – THE GLORIOUS POTATO
+- Celebration System, durable reward queue, spoiler-safe achievements/titles, celebration preferences and dancing pixel bear implemented. Practical acceptance pending.
+- Next: v0.9 – THE GREAT POTATO TRIAL. Feature freeze, full UI harmonization, regression tests, data and offline verification, sound and iPhone acceptance. Pixel bear already implemented; test and polish rather than build again.
+- Then v1.0 – INTO THE WILD.
+
 ## v0.8.4.1 – THE BÄRSERKER · Hotfix
 - Boss Chronicle deletion and focused UI harmonization implemented; device acceptance pending.
-- Next: v0.8.5 – THE GLORIOUS POTATO. Full UI harmonization and regression testing remain part of v0.9.
+- Superseded by v0.8.5. Full UI harmonization and regression testing remain part of v0.9.
 
 ## v0.6 – PROTECT THE POTATO
 - v0.6.1: full JSON export, metadata, export status and seven-day reminder.
@@ -96,5 +101,5 @@ Revalidate earned achievements against corrected evidence; inactivity never revo
 - v0.8.2.3 The Discreet Potato: spoiler-free mystery grouping.
 - v0.8.3 The Summit Bear: Mountain Collection.
 - v0.8.4 The Bärserker: Boss Battles implemented; practical device acceptance pending.
-- v0.8.5 The Glorious Potato: unlock animations, titles and secrets.
+- v0.8.5 The Glorious Potato: shared reward presentation, titles, secrets and dancing pixel bear implemented; device acceptance pending.
 - v0.9 The Great Potato Trial; v1.0 Into the Wild.
