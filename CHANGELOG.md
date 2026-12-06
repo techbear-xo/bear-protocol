@@ -1,3 +1,7 @@
+## v1.0.1 – INTO THE WILD (Touch hotfix)
+- Disable accidental double-tap zoom throughout the app using CSS `touch-action: manipulation`. Normal panning and deliberate pinch zoom remain permitted; no touch-event cancellation or double-tap debounce is used, so rapid taps still reach app controls. Native iPhone/PWA gesture acceptance pending.
+- Update app version, backup/XLSX metadata and service-worker cache `bear-v1001`. Storage key, backup format, assets and gameplay unchanged.
+
 ## v1.0 – INTO THE WILD
 - Final feature-freeze corrections: expanded Summit Collection details use a compact title/location header, close control, evenly spaced description and progress, and a separate aligned expedition-data group. All summit calculations remain unchanged.
 - Sticky back headers retain the v0.9.1 lower padding (10px) and restore the v0.9.0 upper padding (6px for standard/Chronicles headers, 8px for historical editor). Safe-area handling remains separate.

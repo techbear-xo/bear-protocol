@@ -1,3 +1,6 @@
+## v1.0.1 – INTO THE WILD (Touch hotfix)
+- Accidental double-tap zoom suppression; deliberate pinch zoom remains permitted. Verify on installed iPhone PWA alongside normal scrolling, rapid control taps and text entry. No new gameplay features.
+
 ## v1.0 – INTO THE WILD
 - Release build prepared: final Summit Collection, sticky back header and boss resurrection corrections implemented; 149 simulated-browser assertions passed. Feature freeze complete for this build.
 - Release acceptance on the actual iPhone: verify defeated boss stays at 0 HP after returning to Base Camp and reopening the app, manual resurrection starts exactly one new cycle, expanded summit details and sticky spacing, existing data, backup/restore, offline opening and timer/celebration sound. Install only after a backup. If a release blocker appears, issue a narrowly scoped 1.0.x hotfix; do not introduce new features during acceptance.
