@@ -1,3 +1,7 @@
+## v0.9.1 – THE FINAL POTATO POLISH
+- Ten agreed correction/polish tasks implemented; targeted and prior simulated-browser checks passed. No new gameplay features.
+- Next: focused iPhone acceptance of v0.9.1, backup/restore and offline/reload checks. If acceptance is clean, proceed directly to v1.0 – INTO THE WILD; otherwise issue a narrowly scoped hotfix. The former intermediate version split is optional, not a release requirement.
+
 ## v0.9.0 – THE GREAT POTATO TRIAL
 - Feature freeze active. Base Camp and Training first polish package: BC-01–BC-10 / TR-01–TR-11 implemented; targeted simulated-browser checks passed, iPhone acceptance pending.
 - Planned next: v0.9.1 Chronicles, Statistics, Hall of Fame and The Journey; v0.9.2 Mastery, Academy and Settings; v0.9.3 data integrity, offline and regression; v0.9.9 release candidate; v1.0 INTO THE WILD. Version split may be adjusted after testing. No new gameplay features before v1.0.
