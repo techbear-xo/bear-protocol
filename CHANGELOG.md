@@ -1,3 +1,14 @@
+## v0.8.4 – THE BÄRSERKER
+- Boss Arena: four bosses, twelve independent variants, historical definition snapshots and persistent HP (1,000 per cycle; 100/200/350 damage on victory).
+- Reuses Challenge phases, timestamp-based timing, challenge reward ledgers and existing navigation. Dedicated encounter screen prevents pause/skip and records actual confirmations; EMOM confirms work within each minute, AMRAP checks full rounds at duration, Chipper checks ordered completion before cap.
+- Optional weekly side quests, encounter history and per-tier personal bests; failed saved encounters retain confirmed performance. Explicit abort discards the draft with no reward or damage.
+- 16 regular boss achievements and four selectable titles; no additional XP/AP. Bosses use existing WOD & Conditioning AP allocation.
+- Voluntary resurrection stores separate events. Chronological replay applies resurrection only when HP is zero at that event. If correction invalidates a prior win, the event remains in the history but is ineffective; subsequent encounters are replayed in the resulting valid cycle. Damage is capped by remaining HP. Correctly earned achievements survive valid resurrection.
+- Historical correction/deletion replays boss damage, PRs and awards. Backup validation accepts legacy and current versions; XLSX includes Boss Encounters and Boss Resurrections sheets.
+- Ember Goblin assistance and box height are provisional without limits; actual values can be noted. Golem weight references are provisionally retained as agreed. Standards are manually attested at completion.
+- Cache version bear-v084; original storage key retained.
+- Verification: JavaScript syntax, 44 automated logic assertions, Chromium DOM tests (390px viewport, injected HTML, simulated localStorage), successful Chipper and time-simulated EMOM/AMRAP flows, failed attempt, abort, weekly planning, historical edit/delete, draft recovery, legacy/current restore, XLSX generation and core screen smoke tests. Real navigation blocked by environment policy: actual service worker/offline, real storage reload, GitHub Pages deployment, iPhone Safari and complete regression suite remain unverified.
+
 ## v0.8.3.1 – THE ELEGANT MOUNTAINEER
 - Full-width inline summit details, compact independent cards, rounded progress bars and consistent spacing. Expedition logic unchanged.
 
