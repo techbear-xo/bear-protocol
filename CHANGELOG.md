@@ -1,3 +1,13 @@
+## v0.8.4.1 – THE BÄRSERKER · UI & Chronicles Hotfix
+- Boss encounters now use the same full-page historical editor and guarded deletion routine as other Chronicle activities. Deletion recalculates HP, achievements, titles, PRs and resurrection cycles; existing historical undo is available.
+- Victory and failure use one shared Quest Complete card with the normal tiles and a compact encounter result group, rather than a second standalone result card.
+- Compact boss cards with line icons, rounded health meters, shared chevrons, consistent inner cards, seven-column weekday buttons and German-formatted encounter dates. Tier changes preserve the open inner folds and scroll position where possible.
+- Chronicles identify boss battles with their own icons, difficulty and victory/failure label; compact result inline with normal activity details. Challenge classification for statistics and filters remains unchanged.
+- Boss Arena button now lives inside the existing Training tool group, with identical card spacing.
+- Historical boss editor uses the shared activity layout, HH:MM:SS inputs, compact repetition/time pairs, collapsible round groups, notes and the standard delete control. Unchanged displayed times retain original subsecond precision; edited times use whole seconds. Moving an encounter to another date clears the old quest-date assignment.
+- No change to boss definitions, difficulty, HP, XP/AP rules, local storage key, or backup schema. Cache updated to bear-v0841.
+- Verification: JavaScript syntax; 27 Chromium assertions at 390px (injected app HTML, simulated localStorage) including all twelve tier previews, planning, completion success/failure, edit, unchanged exact timestamps, delete, undo, invalidated resurrection/conquest/title, cancel, base camp and no JS runtime errors. Native iPhone Safari, actual localStorage reload and PWA/offline deployment remain to be tested.
+
 ## v0.8.4 – THE BÄRSERKER
 - Boss Arena: four bosses, twelve independent variants, historical definition snapshots and persistent HP (1,000 per cycle; 100/200/350 damage on victory).
 - Reuses Challenge phases, timestamp-based timing, challenge reward ledgers and existing navigation. Dedicated encounter screen prevents pause/skip and records actual confirmations; EMOM confirms work within each minute, AMRAP checks full rounds at duration, Chipper checks ordered completion before cap.

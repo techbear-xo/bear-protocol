@@ -1,3 +1,7 @@
+## v0.8.4.1 – THE BÄRSERKER · Hotfix
+- Boss Chronicle deletion and focused UI harmonization implemented; device acceptance pending.
+- Next: v0.8.5 – THE GLORIOUS POTATO. Full UI harmonization and regression testing remain part of v0.9.
+
 ## v0.6 – PROTECT THE POTATO
 - v0.6.1: full JSON export, metadata, export status and seven-day reminder.
 - v0.6.2: restore validation and recovery.
