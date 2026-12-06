@@ -1,3 +1,6 @@
+## v1.0.2 – INTO THE WILD (Workout UI polish)
+- Live strength workout cards and Engine previews harmonized with the corresponding template builders; no new gameplay features. Targeted browser checks passed. Verify the two updated views on the installed iPhone PWA before continued real-world use.
+
 ## v1.0.1 – INTO THE WILD (Touch hotfix)
 - Accidental double-tap zoom suppression; deliberate pinch zoom remains permitted. Verify on installed iPhone PWA alongside normal scrolling, rapid control taps and text entry. No new gameplay features.
 
