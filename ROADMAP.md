@@ -1,3 +1,8 @@
+## v1.0 – INTO THE WILD
+- Release build prepared: final Summit Collection, sticky back header and boss resurrection corrections implemented; 149 simulated-browser assertions passed. Feature freeze complete for this build.
+- Release acceptance on the actual iPhone: verify defeated boss stays at 0 HP after returning to Base Camp and reopening the app, manual resurrection starts exactly one new cycle, expanded summit details and sticky spacing, existing data, backup/restore, offline opening and timer/celebration sound. Install only after a backup. If a release blocker appears, issue a narrowly scoped 1.0.x hotfix; do not introduce new features during acceptance.
+- After acceptance: real-world training and feedback. Keep new features in The Far, Far Wilderness backlog rather than changing the release baseline.
+
 ## v0.9.1 – THE FINAL POTATO POLISH
 - Ten agreed correction/polish tasks implemented; targeted and prior simulated-browser checks passed. No new gameplay features.
 - Next: focused iPhone acceptance of v0.9.1, backup/restore and offline/reload checks. If acceptance is clean, proceed directly to v1.0 – INTO THE WILD; otherwise issue a narrowly scoped hotfix. The former intermediate version split is optional, not a release requirement.
