@@ -1,3 +1,7 @@
+## v1.2.0 – THE ART OF LITTLE THINGS
+- Secret Potato Audit: 15 work packages implemented, including unified week overview, warm-up sets, two-exercise supersets, exercise search, harmonized cards, About and 10-day Mastery windows. 58 targeted simulated-browser checks passed.
+- Next: export backup before replacing GitHub Pages files; verify existing activity history, planned/live strength warm-ups and paired rounds, new navigation and native iPhone/offline behavior. No reset. Keep previous ZIP and backup until acceptance.
+
 ## v1.1.1 – THE POTATO POLISH
 - Live feedback addressed: Roots moved to ritual management, Hibernation switch unified with existing Settings switches, and rolling Attribute Condition thresholds implemented independently of maintenance/decay. 38 targeted simulated-browser checks passed.
 - Next: back up v1.1.0, replace GitHub Pages files without resetting, verify v1.1.1 and inspect the three changed views on the installed iPhone. Check offline/reload in the native PWA. No new gameplay features.
