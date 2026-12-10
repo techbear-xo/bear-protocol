@@ -1,3 +1,8 @@
+## v1.1.0 – THE MASTERY REBALANCE
+- Implemented: rebalanced AP, Roots of Mastery, Rusty Bear, Muscle Memory/Deep Roots, Mastery Chronicle and Hibernation. Existing Mastery visual identity retained; right-edge chevron and expandable details. 94 targeted Chromium checks passed using simulated localStorage. See CHANGELOG.md for migration decisions and limitations.
+- Next: export the real v1.0.3 JSON backup, replace the existing GitHub Pages files without resetting data, verify version 1.1.0, check real Mastery balances, inspect the ritual assignment and switch Hibernation on/off; confirm installed iPhone offline/reload behavior. Native Service Worker test was blocked by the test environment. Keep the previous ZIP/backup until acceptance is complete.
+- No additional Far, Far Wilderness features in this release. Larger Playground classification remains a future builder extension.
+
 ## v1.0.3 – INTO THE WILD (Strength spacing)
 - Small live strength card spacing adjustment; no gameplay or storage changes. Targeted regression checks passed; verify visually on iPhone.
 
