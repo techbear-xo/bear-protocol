@@ -1,3 +1,8 @@
+## v1.4.1 – THE LITTLE REFINEMENTS
+- Fourteen approved refinements implemented across navigation, accordions, Nerdy Potato, Evergreen UI and historical training integration. 108 targeted simulated-browser checks passed. See CHANGELOG.md and LIVING_BEAR.md.
+- Next: back up v1.4.0, deploy all files, verify version and real historical logs, test navigation/scroll/accordion on installed iPhone, review Historical Pawprints and optionally classify activity minutes. Native offline and backup behavior still require live acceptance. Keep original backup and prior ZIP. No reset.
+- Feature freeze recommended after acceptance. Yoga Flow, Trail Journal, photos and durable storage migration remain future work.
+
 ## v1.4.0 – THE LIVING BEAR
 - Living Bear feature areas and three design corrections integrated; see LIVING_BEAR.md and CHANGELOG.md for details, test results and limitations. 82 targeted simulated-browser checks passed.
 - Next: export personal 1.3.2 backup, replace all app files, verify version and real history, open Vital Signs / Bear Assessment, set optional profile, enter a test value, export backup, check iPhone offline operation. No reset. Keep previous ZIP and backup until acceptance.
