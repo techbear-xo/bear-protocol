@@ -1,3 +1,8 @@
+## v1.3.0 – THE HEART OF THE WILD
+- All five councils integrated: accessible seasonal Cabin, Northern Star/Promise, Check-In 2.0 and event-aware Mentor, Evidence of Growth, Little Pawprint and Gentle Return, free-form Adventure Jar, text Treasure Chest, Sunday Campfire and archive. 569 library entries. No extra personal-feature XP/AP. 79 targeted simulated-browser checks passed; see CHANGELOG.md for technical choices and limitations.
+- Photos: deferred to a separate update (candidate v1.3.1) until native image storage, backup and restore can be safely verified. Text memories included in v1.3.0.
+- Next: export the real v1.2.0 backup, deploy every file in this ZIP to the existing GitHub Pages root, verify version 1.3.0, existing history, actual Check-In, Cabin, Mentor, training adjustments and backup. Test installed iPhone and offline operation. No reset. Keep previous ZIP and backup until acceptance. After acceptance, prioritize real-life use and narrowly scoped fixes rather than expanding the feature set.
+
 ## v1.2.0 – THE ART OF LITTLE THINGS
 - Secret Potato Audit: 15 work packages implemented, including unified week overview, warm-up sets, two-exercise supersets, exercise search, harmonized cards, About and 10-day Mastery windows. 58 targeted simulated-browser checks passed.
 - Next: export backup before replacing GitHub Pages files; verify existing activity history, planned/live strength warm-ups and paired rounds, new navigation and native iPhone/offline behavior. No reset. Keep previous ZIP and backup until acceptance.
