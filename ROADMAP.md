@@ -1,3 +1,7 @@
+## v1.4.2 – THE EVERGREEN SIMPLIFICATION
+- Simplified Roots formula v2 and RPE intensity distribution, removed completion intensity prompts and duplicate reference buttons. See CHANGELOG.md and LIVING_BEAR.md. 134 simulated-browser checks passed.
+- Next: export personal 1.4.1 JSON backup, replace all files in existing GitHub Pages location, verify version, historical training counts and RPE chart, confirm aerobic completeness date only when appropriate, check real iPhone navigation and offline behavior. No reset. Feature freeze after acceptance. Yoga Flow, Trail Journal, photos and durable storage migration remain future work.
+
 ## v1.4.1 – THE LITTLE REFINEMENTS
 - Fourteen approved refinements implemented across navigation, accordions, Nerdy Potato, Evergreen UI and historical training integration. 108 targeted simulated-browser checks passed. See CHANGELOG.md and LIVING_BEAR.md.
 - Next: back up v1.4.0, deploy all files, verify version and real historical logs, test navigation/scroll/accordion on installed iPhone, review Historical Pawprints and optionally classify activity minutes. Native offline and backup behavior still require live acceptance. Keep original backup and prior ZIP. No reset.
