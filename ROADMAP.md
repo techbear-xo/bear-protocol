@@ -1,3 +1,8 @@
+## v1.4.0 – THE LIVING BEAR
+- Living Bear feature areas and three design corrections integrated; see LIVING_BEAR.md and CHANGELOG.md for details, test results and limitations. 82 targeted simulated-browser checks passed.
+- Next: export personal 1.3.2 backup, replace all app files, verify version and real history, open Vital Signs / Bear Assessment, set optional profile, enter a test value, export backup, check iPhone offline operation. No reset. Keep previous ZIP and backup until acceptance.
+- Feature freeze recommended after live verification; future small fixes only. Yoga Flow, Trail Journal and photo support remain future work; photo storage and native restore must be verified before release. Durable storage migration for high-frequency multi-decade data remains a future technical requirement.
+
 ## v1.3.2 – THE REBELLIOUS PIXEL
 - Eight agreed UI/radar work packages completed. 54 targeted simulated-browser checks passed; see CHANGELOG.md for decisions and limits.
 - Next: export real v1.3.1 backup, replace all files on GitHub Pages, confirm 1.3.2 and visually verify Base Camp, Mastery radar, Northern Star, week overview and Wise Engine on iPhone. No reset required.
