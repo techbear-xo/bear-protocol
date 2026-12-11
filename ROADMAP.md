@@ -1,3 +1,8 @@
+## v1.3.2 – THE REBELLIOUS PIXEL
+- Eight agreed UI/radar work packages completed. 54 targeted simulated-browser checks passed; see CHANGELOG.md for decisions and limits.
+- Next: export real v1.3.1 backup, replace all files on GitHub Pages, confirm 1.3.2 and visually verify Base Camp, Mastery radar, Northern Star, week overview and Wise Engine on iPhone. No reset required.
+- Proposed v1.4.0 – THE LIVING BEAR: design The Vital Signs (manual physiological measures, trends, source/method) and The Bear Assessment (repeatable fitness tests); agree metrics, protocols and Evidence of Growth integration before implementation. Photo support remains deferred to separate release pending native storage/restore verification.
+
 ## v1.3.1 – THE CABIN POLISH
 - Fourteen approved UI polish work packages completed. Minimal gold outline illustrations, integrated Cabin entry, compact personal cards, Promise Library subpage, organized settings and simplified historical check-in labels. 67 targeted simulated-browser checks passed. No gameplay or data schema changes.
 - Next: export real v1.3.0 backup, deploy every file in v1.3.1 ZIP, inspect the installed iPhone and verify history, settings, navigation and offline behavior. Keep the prior ZIP and backup until acceptance. Photo support remains deferred to a separate future update until native storage and restore are verified.
