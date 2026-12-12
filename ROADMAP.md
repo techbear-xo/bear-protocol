@@ -1,3 +1,8 @@
+## v1.4.3 – THE MORNING AUDIT
+- Nine approved refinements implemented; additional backup version-gate repair. See CHANGELOG.md. 59 targeted simulated-browser checks passed.
+- Next: export personal JSON backup, replace all 25 app files at existing GitHub Pages location, verify version, prior data, Outdoor pace entry, Data & Privacy, Mastery Guide and real offline behavior. Keep the prior ZIP and backup. No reset.
+- Feature freeze after acceptance. Yoga Flow, Trail Journal, photos and durable storage migration remain future work.
+
 ## v1.4.2 – THE EVERGREEN SIMPLIFICATION
 - Simplified Roots formula v2 and RPE intensity distribution, removed completion intensity prompts and duplicate reference buttons. See CHANGELOG.md and LIVING_BEAR.md. 134 simulated-browser checks passed.
 - Next: export personal 1.4.1 JSON backup, replace all files in existing GitHub Pages location, verify version, historical training counts and RPE chart, confirm aerobic completeness date only when appropriate, check real iPhone navigation and offline behavior. No reset. Feature freeze after acceptance. Yoga Flow, Trail Journal, photos and durable storage migration remain future work.
