@@ -1,3 +1,8 @@
+## v1.4.4 – THE DANCING PIXEL (2026-12-12)
+- Outdoor performance layout: distance full width; fixed Pace/km/h switch above two aligned, equal-width inputs (pace/speed left, elevation right); conversion hint on its own stable row. Applies to live summary, manual entry and historical edit. Switching does not move controls or following section, or alter canonical speed. Other device layouts and all calculation/reward rules unchanged.
+- App, backup/export version and service-worker cache updated; backup format and storage key unchanged.
+- QA: 59 previous targeted Chromium assertions rerun and 13 new checks passed, including geometry comparisons in all three entry paths at 320/390/680px with filled/empty inputs, and treadmill/rowing switching. No observed page JavaScript errors. Mocked storage/service worker; native iPhone and real offline behavior not tested. No reset.
+
 ## v1.4.3 – THE MORNING AUDIT (2026-12-12)
 - Nine approved refinements: aerobic corrections accessed via Historical Pawprints and existing activity dates; empty correction days have no save action. Vital history spacing, German date and aggregation labels; Data & Privacy now selects the actual storage/privacy section rather than the profile form; settings intro spacing. Roots displays exact non-overlapping date ranges, documented counts and coverage bars (not fitness scores), including separately marked unconfirmed aerobic minutes. Formula v2 unchanged.
 - Training Intensity: rounded whole-minute display only; unknown RPE category shown only when at least one entry has unknown RPE, including entries without duration. Percentages use unrounded underlying minutes.

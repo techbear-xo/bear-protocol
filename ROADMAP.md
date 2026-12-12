@@ -1,3 +1,8 @@
+## v1.4.4 – THE DANCING PIXEL
+- Outdoor pace/speed layout micro-fix. 72 browser assertions passed, including exact layout alignment and stable switching in all three input paths. See CHANGELOG.md.
+- Next: personal JSON backup; deploy all 25 app files; verify version, prior logs, Outdoor pace toggle and real offline behavior. No reset.
+- Feature freeze after acceptance. Yoga Flow, Trail Journal, photos and durable storage migration remain future work.
+
 ## v1.4.3 – THE MORNING AUDIT
 - Nine approved refinements implemented; additional backup version-gate repair. See CHANGELOG.md. 59 targeted simulated-browser checks passed.
 - Next: export personal JSON backup, replace all 25 app files at existing GitHub Pages location, verify version, prior data, Outdoor pace entry, Data & Privacy, Mastery Guide and real offline behavior. Keep the prior ZIP and backup. No reset.

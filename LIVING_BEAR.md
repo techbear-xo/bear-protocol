@@ -1,3 +1,6 @@
+# v1.4.4 – THE DANCING PIXEL
+Outdoor pace/speed layout only: fixed selector, aligned inputs, fixed conversion-hint row. Canonical speed, all Evergreen calculations and RPG mechanics unchanged. Backup validator accepts versions through 1.4.4; backup format unchanged.
+
 # v1.4.3 – THE MORNING AUDIT
 Roots formula v2 and all calculation windows/coverage rules are unchanged. Display now shows both date ranges and compact coverage bars. Endurance total in the view is confirmed aerobic minutes plus separately identified unconfirmed logged minutes; no double counting of complete external periods. Corrections are accessed through Historical Pawprints. Intensity chart rounding is display-only, and unknown RPE is shown when present. Outdoor pace is converted to the existing km/h speed field; rowing pace remains independent. Backup format unchanged; validator accepts versions through 1.4.3. See CHANGELOG.md for test scope.
 
