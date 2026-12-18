@@ -168,3 +168,6 @@ button.timerswitch[role=switch][aria-checked=true] > span {transform:translateX(
 .woodVitalHistory .ironHistoryOuter>summary{padding:0}
 
 .simpSummary .woodSummaryPR .prlist{margin:8px 0 0}.simpSummary .woodSummaryPR .prcard:last-child{margin-bottom:0}
+
+/* Safe Potato uses the regular card and full-width button rhythm. */
+.woodRecovery{display:grid;gap:12px}.woodRecovery p{margin:0 0 4px;line-height:1.5}.woodRecovery button.wide{margin:0;width:100%;white-space:normal}

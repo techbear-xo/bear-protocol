@@ -1,4 +1,4 @@
-const C='bear-v151';
+const C='bear-v152';
 const SHELL=['./','./index.html','./manifest.json','./icon.png','./cabin.jpg','./cabin_spring.jpg','./cabin_summer.jpg','./cabin_autumn.jpg','./living.css','./living.js','./refinements.js','./refinements.css','./heart.css','./heart.js','./heart-library.js','./inside_spring.webp','./inside_summer.webp','./inside_autumn.webp','./inside_winter.webp','./simplicity.js','./reconstruction.js','./hardening.js','./release-checks.js','./simplicity.css','./jar.svg','./treasure.svg','./campfire.svg'];
 const root=new URL('./',self.location.href);const shellURLs=new Set(SHELL.map(x=>new URL(x,root).href));
 self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(SHELL.map(x=>new Request(new URL(x,root),{cache:'reload'})))).catch(async err=>{await caches.delete(C);throw err})));
