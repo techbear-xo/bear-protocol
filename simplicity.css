@@ -1,0 +1,54 @@
+body {-webkit-user-select:none;user-select:none;}
+input,textarea,[contenteditable=true] {-webkit-user-select:text;user-select:text;}
+img {-webkit-touch-callout:none; -webkit-user-drag:none;}
+html.simpKeyboard #nav {display:none!important;visibility:hidden!important;pointer-events:none!important;}
+.simpVitals {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:8px 0 16px;}
+.simpVitalCard {display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:6px;min-width:0;padding:14px;background:#253128;border:1px solid transparent;border-radius:14px;}
+.simpVitalCard.selected {border-color:#9caf91;}
+.simpVitalCard b {font-size:1.35rem;overflow-wrap:anywhere;}
+.simpAge {display:flex;align-items:center;flex-direction:column;gap:6px;text-align:center;}
+.simpAge b {font-size:2rem;color:#d5bb78;}
+.simpSettings details {padding:12px;margin-bottom:12px;}
+.simpWeekly {margin-bottom:16px;}
+.simpWeekly>summary {font-weight:600;cursor:pointer;padding:12px 0;}
+.simpSet {position:relative;touch-action:pan-y;}
+.simpSetNumber {min-width:28px;padding:3px;background:transparent;border:0;color:inherit;}
+.simpSwipeDelete {visibility:hidden;pointer-events:none;color:#d9a09a;border:0;background:#683e39;}
+.simpSet.swiped .simpSwipeDelete {visibility:visible;pointer-events:auto;}
+.simpDots {font-size:24px;padding:4px 10px;background:transparent;border:0;}
+.simpTextAction {background:transparent!important;border:0!important;}
+.simpActionMenu {max-width:min(90vw,380px);padding:16px;color:#e3e7dd;background:#253128;border:1px solid #506452;border-radius:16px;}
+.simpActionMenu button {margin:4px 0;}
+.heartHistoricFields [hidden], .timeForm [hidden] {display:none!important;}
+.hofTotalProgress[role=button] {cursor:pointer;}
+.simpSummary{text-align:left;display:grid;gap:8px}.simpSummaryBlock{background:#19261e;border-radius:12px;padding:12px}.simpKV{justify-content:space-between;gap:10px;padding:7px 0}.simpKV + .simpKV{border-top:1px solid #405044}.simpReadExercise{display:grid;gap:5px;margin:6px 0 12px}.simpReadSet{display:grid;grid-template-columns:32px repeat(3,minmax(0,1fr));gap:4px;text-align:center;padding:6px 0;border-bottom:1px solid #405044}.simpBatchMetric{padding:10px 0;border-bottom:1px solid #405044}.simpBatchMetric:last-child{border-bottom:0}.simpBatchMetric details{padding:6px 0}.simpPeriod[hidden],.simpPeriodDetails[hidden]{display:none!important}.simpIconGrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}.simpIconChoice{display:flex;align-items:center;justify-content:center;gap:5px;padding:8px;border:1px solid #405044;border-radius:8px}.simpIconChoice:has(input:checked){background:#506a48}.simpIconChoice input{width:auto}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.simpHofGroup { margin: 16px 0; border: 0; background: transparent; padding: 0; }
+.simpHofHeading { display:flex; align-items:center; justify-content:space-between; gap:8px; margin:0 0 8px; color:var(--muted,#b4c6a9); font-size:.8rem; font-weight:600; text-transform:uppercase; }
+.simpHofGroup .hofGrid { margin:0; }
+/* Woodland form grammar: small readable labels, aligned inputs, inline errors. */
+.woodDuration {min-width:0;}
+.woodDuration input {font-variant-numeric:tabular-nums; min-width:0; width:100%; min-height:44px;}
+.woodDuration .woodFieldError {display:block;color:#e3a8a0;font-size:.75rem;line-height:1.35;white-space:normal;}
+.woodDuration .woodFieldError[hidden] {display:none!important;}
+.woodDuration input[aria-invalid=true] {border-color:#d9a09a;}
+.simpDots {min-width:44px;min-height:44px;flex-shrink:0;}
+.ac-numbers,.slotVolume,.slotIntensity,.engineGrid {min-width:0;}
+.ac-numbers>label,.slotVolume>label,.slotIntensity>label,.engineGrid>label {min-width:0;}
+@media (max-width:380px){.ac-numbers:has(.woodDuration),.slotVolume:has(.woodDuration){grid-template-columns:repeat(2,minmax(0,1fr));}.ac-numbers .woodDuration input,.slotVolume .woodDuration input {padding-inline:6px;}}
+.woodSectionTitle {display:block;margin:20px 0 8px;letter-spacing:.035em;text-transform:uppercase;}
+.woodSectionTitle+section {margin-top:0;}
+
+/* Historical Academy sections: same field grammar as the other travel editors. */
+.acHistoricalRow{display:grid;gap:8px;padding:12px 0;border-bottom:1px solid #ffffff15;min-width:0}.acHistoricalRow:last-of-type{border-bottom:0}.acHistoricalRow label{min-width:0}.acHistoricalResults{margin-bottom:12px}.acHistoricalRow b{overflow-wrap:anywhere}
+
+/* dev.16: no unused weight column for timed sets; leave room for HH:MM:SS on narrow screens. */
+.liveStrengthCard>.set.woodTimeSet{grid-template-columns:16px minmax(0,1.9fr) minmax(0,.8fr) 34px 30px}
+.histSet.woodTimeSet{grid-template-columns:20px minmax(0,1.9fr) minmax(0,.8fr) 32px}
+.woodTimeSet>:nth-child(2){display:none}
+.woodActualTime{font-variant-numeric:tabular-nums;letter-spacing:-.3px}
+.woodActualTime[aria-invalid=true]{border-color:#d39791;outline:1px solid #d39791}
+@media(max-width:350px){.liveStrengthCard>.set.woodTimeSet{grid-template-columns:13px minmax(0,2fr) minmax(0,.7fr) 30px 27px}.liveStrengthCard>.set>.woodActualTime,.histSet>.woodActualTime{font-size:14px;padding-inline:1px}}
+.lvForm .woodFieldError {display:block;color:#e3a8a0;font-size:.75rem;line-height:1.35;white-space:normal}
+.lvForm .woodFieldError[hidden] {display:none!important}
+
+.histSet>.woodHistRowError{grid-column:1/-1;text-align:left}.woodHistRowError[hidden]{display:none}
