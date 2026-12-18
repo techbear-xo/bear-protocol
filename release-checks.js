@@ -111,7 +111,9 @@ swapDay=function(i){
 };
 savePlan=function(){
  const next=planDraft.map(r=>[r[0],r[1],r[1]==='Rest & Roam'?'Regeneration':r[1]==='Keine Vorgabe'?'Freier Tag':templateByName(r[1])?.kind==='strength'?'Krafttraining':templateByName(r[1])?.kind==='endurance'?'Cardio':'Sunday Side Quest']);
- if(integrityPlanTransaction(()=>{integrityFreezeMain();db.weekPlan=next}))backPanel();
+ const base=db.weekPlan||week, effective=currentWeek().map(r=>[...r]), changed=next.map((r,i)=>r[1]!==base[i][1]);
+ if(integrityPlanTransaction(()=>{integrityFreezeMain();if(db.weekOverrides?.[weekKey()]){db.weekOverrides[weekKey()]=effective.map((r,i)=>changed[i]&&weekDate(i)>=day()&&!missionDone(r[1],weekDate(i))?[...next[i]]:r)}db.weekPlan=next})){simpWeekOpen=true;backPanel()}
+
 };
 const integrityOldScheduledDays=simpScheduledDays;
 simpScheduledDays=function(kind,c,date=day(),base=false){
@@ -340,3 +342,6 @@ function integrityTemplatePlanned(name){
  if((db.weekPlan||week).some(row=>row[1]===name))return true;
  return Object.entries(db.weekOverrides||{}).some(([monday,rows])=>monday>=weekKey()&&rows.some((row,i)=>masteryNext(monday,i)>=day()&&!missionDone(row[1],masteryNext(monday,i))&&row[1]===name));
 }
+
+/* Woodland Revision III – ritual headings are section labels, not card contents. */
+const woodIIIRitualManage=polishRitualManage;polishRitualManage=function(){let h=woodIIIRitualManage();if(ritualView!=='edit')return h;return h.replace('class="fancyform"','class="fancyform woodRitualForm"').replace(/(<section(?: class="[^"]+")?>)<small(?: class="[^"]+")?>(RITUAL DETAILS|SYMBOL|WOCHENTAGE|RITUAL MANAGEMENT|RITUAL CHRONICLE)<\/small>/g,(_,section,label)=>`<small class="heartSectionLabel woodRitualLabel">${label}</small>${section}`)};

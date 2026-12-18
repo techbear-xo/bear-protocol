@@ -52,3 +52,119 @@ html.simpKeyboard #nav {display:none!important;visibility:hidden!important;point
 .lvForm .woodFieldError[hidden] {display:none!important}
 
 .histSet>.woodHistRowError{grid-column:1/-1;text-align:left}.woodHistRowError[hidden]{display:none}
+
+/* v1.5.1 Woodland foundation: inherit the v1.4.4 palette, card and control rhythm. */
+:root {--wood-card:#263229;--wood-field:#24382c;--wood-edge:#526b4a;--wood-muted:#b4c6a9;--wood-gap:10px;--wood-pad:16px;--wood-radius:17px;--wood-section-gap:24px;}
+#app > .heartSectionLabel {margin:var(--wood-section-gap) 0 8px;line-height:1.35;}
+#app > .heartSectionLabel + :is(section,details,.toolcard,.simpVitals) {margin-top:0;}
+#app > .heartPanel:not(.heartSetting),#app > .woodLibraryGroup {padding:var(--wood-pad);border-radius:var(--wood-radius);margin-bottom:var(--wood-gap);}
+#app > .heartSetting {margin:var(--wood-gap) 0;}
+#app > .heartSettingHead,.heartSetting .heartSettingHead {min-height:64px;}
+/* The original timer switch was scoped to .timersettings. Apply its exact shape everywhere. */
+button.timerswitch[role=switch],.timersettings button.timerswitch[role=switch] {position:relative;display:block;flex:0 0 46px;box-sizing:border-box;width:46px;height:28px;min-width:46px;min-height:28px;padding:3px;margin:0;border-radius:20px;background:#171f1a;border:1px solid var(--wood-edge);overflow:visible;}
+button.timerswitch[role=switch][aria-checked=true] {background:var(--wood-edge);}
+button.timerswitch[role=switch]::after {content:"";position:absolute;inset:-8px 0;}
+button.timerswitch[role=switch] > span {width:20px;height:20px;border-radius:50%;display:block;background:#899f80;transform:none;}
+button.timerswitch[role=switch][aria-checked=true] > span {transform:translateX(17px);background:#e1e4d7;}
+.woodSwitchRow {display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:48px;}
+.woodSwitchRow > span {min-width:0;font-weight:400;}
+.woodLibraryRow {padding:8px 0;}
+.woodLibraryRow+.woodLibraryRow {border-top:1px solid #405443;}
+.woodLibraryRow:first-child {padding-top:0}.woodLibraryRow:last-child {padding-bottom:0}
+/* Aligned form controls, not a blanket override of all training inputs. */
+.slotIntensity {align-items:end;}
+.slotIntensity input,.slotIntensity select {display:block;box-sizing:border-box;height:44px;min-height:44px;font-size:16px;margin:4px 0 0;}
+.simpActionMenu {box-sizing:border-box;width:calc(100% - 32px);max-width:380px;padding:16px;background:var(--wood-card);border-radius:var(--wood-radius);}
+.woodMenuHead {display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px;}
+.woodMenuHead h3 {margin:0;font-size:18px;}
+.simpActionMenu .woodMenuClose {width:44px;height:44px;padding:0;border:0;background:transparent;font-size:24px;color:var(--wood-muted);margin:0;}
+.simpActionMenu .woodMenuAction {display:flex;align-items:center;gap:12px;min-height:44px;width:100%;margin:0;padding:10px 4px;border:0;background:transparent;text-align:left;border-radius:8px;}
+.woodMenuAction .ico {width:20px;height:20px;}
+.simpActionMenu .woodMenuDanger {border-top:1px solid #405443;border-radius:0;color:#d9a09a;margin-top:4px;}
+.woodMenuDanger .ico {color:inherit;}
+.woodMenuAction:focus-visible,.woodMenuClose:focus-visible {outline:2px solid var(--wood-muted);outline-offset:1px;}
+.simpExpedition .fancycopy {flex:1;}
+.simpVitals {gap:8px;margin:0 0 var(--wood-gap);}
+.simpVitalCard {padding:12px;border-radius:15px;gap:5px;min-width:0;}
+.simpVitals[data-category=core] {grid-auto-rows:1fr;}
+.simpVitals[data-category=core] .simpVitalCard {min-height:136px;align-items:center;text-align:center;justify-content:center;}
+.simpVitalCard .woodVitalValue {font-size:1.35rem;display:flex;align-items:baseline;justify-content:center;flex-wrap:wrap;gap:4px;line-height:1.25;}
+.woodVitalValue small {font-size:.72rem;font-weight:400;overflow-wrap:normal;}
+.simpVitalCard>small {overflow-wrap:anywhere;line-height:1.3;}
+
+/* Woodland Revision II – compact training layout; original woodland components. */
+.woodWeekly{margin:10px 0;padding:16px;border-radius:var(--wood-radius);background:var(--wood-card)}
+.woodWeekly>summary{display:flex;align-items:center;justify-content:space-between;list-style:none;padding:0;min-height:32px;font-weight:650}
+.woodWeekly>summary::-webkit-details-marker{display:none}.woodWeekly>summary:after{content:'';border-right:1.6px solid var(--wood-muted);border-bottom:1.6px solid var(--wood-muted);width:8px;height:8px;transform:rotate(45deg);margin-right:4px}.woodWeekly[open]>summary:after{transform:rotate(225deg)}
+.woodWeekMeta{display:flex;align-items:center;gap:6px;justify-content:space-between;margin:10px 0 0;padding:0 0 6px;border-bottom:1px solid #405443}.woodWeekMeta small{font-size:12px;line-height:1.3}.woodWeekEdit{width:36px;height:40px;padding:4px;margin:0;border:0;background:transparent;flex:none}.woodWeekEdit .ico{width:18px;height:18px}
+.woodWeekDay{display:grid;grid-template-columns:30px minmax(0,1fr);gap:10px;padding:8px 0;align-items:start}.woodWeekDay+.woodWeekDay{border-top:1px solid #405443}.woodWeekDay .weekDayStamp{padding-top:7px;min-width:0;width:30px}.woodWeekDay.weekToday .weekDayStamp b{color:#d5bb78}.woodWeekDay .weekDayStamp i{background:#d5bb78}
+.woodWeekEntries{min-width:0}.woodWeekEntries>.weekrow,.woodWeekEntries>.weekchallenge{display:flex;align-items:center;gap:9px;min-height:40px;margin:0!important;padding:5px 0!important;background:none!important;border:0!important;border-radius:0!important;grid-template-columns:none}.woodWeekEntries>*+*{border-top:1px solid #405443!important}.woodWeekEntries .fancycopy{flex:1;min-width:0;overflow-wrap:anywhere;gap:2px}.woodWeekEntries .fancycopy b{font-size:15px;line-height:1.3}.woodWeekEntries .fancycopy small{font-size:12px;line-height:1.3}.woodWeekEntries>.weekrow>.ico,.woodWeekEntries>.weekchallenge>.ico{width:22px;height:22px;flex:none}.woodWeekEntries .questaction{margin:0;min-width:36px;width:36px;height:38px;padding:4px;flex:none}.woodWeekRest .fancycopy b{font-weight:500;color:var(--wood-muted)}
+.woodForceCard{padding:14px 14px 12px;margin:10px 0;border-radius:var(--wood-radius);min-width:0}.woodForceHead{display:flex;align-items:flex-start;gap:8px;margin-bottom:10px;padding-bottom:8px;border-bottom:1px solid #405443}.woodForceHead .liveStrengthCopy{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}.woodForceHead .exerciseName{min-height:24px;font-size:16px;line-height:1.3}.woodForceHead small{font-size:12px;line-height:1.35;margin:0}.woodForceHead .simpDots{margin:-5px -5px 0 0;flex:none;width:44px;height:40px;padding:0;text-align:center}
+.woodForceCard>.set{display:grid;grid-template-columns:24px repeat(3,minmax(0,1fr)) 36px;gap:6px;margin:6px 0;align-items:center;position:relative;overflow:hidden}.woodForceCard>.set.woodTimeSet{grid-template-columns:24px minmax(0,1.9fr) minmax(0,.8fr) 36px}.woodForceCard>.set .simpSetNumber{display:block;text-align:center;min-width:0;font-size:13px;padding:0}.woodForceCard>.set>.check{width:36px;height:40px;margin:0}.woodForceCard>.set>input{min-width:0;width:100%;margin:0}.woodForceCard>.set .simpSwipeDelete{position:absolute;right:0;top:0;bottom:0;width:40px;height:100%;margin:0;z-index:2;border-radius:8px;display:none}.woodForceCard>.set.swiped .simpSwipeDelete{display:block}.woodForceCard>.set.swiped>:not(.simpSwipeDelete){transform:translateX(-44px)}.woodForceCard>.set.swiped{background:#683e39}.woodForceCard>.set.swiped>input{background:var(--wood-field)}.woodForceCard>.setactions{padding:0;margin:10px 0 0}.woodAddSet{border:1px solid var(--wood-edge)!important;background:var(--wood-field)!important;min-height:42px;margin:0!important}
+.woodWiseShort{display:block;padding:10px!important;margin:0 0 10px!important;border-radius:10px}.woodWiseShort .wise-line{display:flex;align-items:center;gap:8px;font-size:13px;line-height:1.35}.woodWiseShort .woodWiseWeight{display:block;margin:3px 0 0;color:var(--wood-muted);font-size:13px}.woodWiseShort button{margin:8px 0 0;min-height:36px;font-size:14px}
+.woodRestbox{padding:8px 10px;margin:8px 0 0;border-radius:12px}.woodRestbox .restline{display:grid;grid-template-columns:36px minmax(0,1fr) 36px 40px 40px;gap:5px;align-items:center}.woodRestbox .restline button{margin:0;min-width:0;padding:4px;height:40px}.woodRestbox .restline b{font-size:22px;text-align:center}.woodRestbox .restline button:nth-of-type(3){background:var(--wood-edge)}
+.monkeditor>.heartSectionLabel{display:block;margin:24px 0 8px}.monkeditor>.heartSectionLabel+section{margin-top:0}.woodStructure{padding:12px!important}.woodStructure .strengthSlot{margin:0 0 8px;padding:12px}.woodStructure .strengthSlot:last-of-type{margin-bottom:10px}.woodStructure .woodAddSet{width:100%}.woodWiseEngine{margin-top:0}
+@media(max-width:350px){.woodForceCard{padding:12px}.woodForceCard>.set{grid-template-columns:20px repeat(3,minmax(0,1fr)) 32px;gap:4px}.woodForceCard>.set.woodTimeSet{grid-template-columns:20px minmax(0,2fr) minmax(0,.7fr) 32px;gap:4px}.woodForceCard>.set>.check{width:32px}.woodWeekDay{gap:6px}.woodWeekly{padding:12px}.woodWeekEntries .fancycopy b{font-size:14px}.woodWeekMeta small{font-size:11px}}
+.woodWeekEntries>.weekrow+.weekchallenge,.woodWeekEntries>.weekchallenge+.weekchallenge{border-top:1px solid #405443!important;padding-top:7px!important}
+.woodWeekEntries>.weekrow:not(.woodWeekRest) .fancycopy b{color:#e1e4d7}.woodWeekSelected{outline:1px solid var(--wood-edge);border-radius:8px}.woodWeekEditing>.woodWeekMeta b{font-size:14px}.woodWeekEditing>label{margin-top:8px}.woodWeekEditing>.woodWeekDay:first-of-type{margin-top:8px}.woodEllipsis{display:inline-flex;align-items:center;justify-content:center;gap:4px;vertical-align:middle}.woodEllipsis i{display:block;width:3px;height:3px;border-radius:50%;background:currentColor}
+
+/* Woodland Revision III — shared rhythm, no additional card nesting. */
+.woodRitualForm > section,.woodRitualLabel + section {margin:0 0 var(--wood-gap);padding:var(--wood-pad);border-radius:var(--wood-radius)}
+.woodRitualForm > .woodRitualLabel {display:block;margin:var(--wood-section-gap) 0 8px;line-height:1.35}
+.woodRitualForm > section > label:first-child {margin-top:0}
+.woodRitualForm .ritualicons,.woodRitualForm .ritualdays {margin-top:0}
+.woodFireDate {margin:0 0 var(--wood-gap);line-height:1.45}
+.woodFireDate b,.woodFireDate small {display:block}.woodFireDate small {margin-top:4px}
+#app > .woodFireOverview,#app > .woodFireReflection,#app > .woodFireForm {margin:0 0 var(--wood-gap);padding:var(--wood-pad);border-radius:var(--wood-radius)}
+.woodFireOverview .heartTiles {margin:0;gap:8px}.woodFireOverview .heartTiles>div {min-width:0;padding:12px 6px}.woodFireOverview .heartTiles b {font-size:clamp(16px,5vw,22px);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.woodFireOverview .heartTiles>p,.woodFireReflection .heartText {margin:0}.woodFireReadHead {display:flex;align-items:center;justify-content:space-between;margin:0 0 var(--wood-gap)}
+.woodFireReadHead .woodFireEdit {background:transparent;border:0;padding:10px 0 10px 10px;margin:0;min-width:44px;min-height:44px;display:flex;align-items:center;justify-content:flex-end;color:var(--wood-muted)}
+.woodFireEdit .ico {width:20px;height:20px}
+.woodFireForm>label:first-child {margin-top:0}.woodFireForm textarea {box-sizing:border-box}
+
+.woodFireOverview .heartTiles>p {grid-column:1/-1}
+
+/* v1.5.1 IV: shared performance summary, compact as the original Chronicle. */
+.chronDay{padding:12px;border-radius:var(--wood-radius)}
+.chronActivity{padding:10px;border-radius:14px}
+.chronDetail{padding:10px 0 0}
+.simpSummary{gap:8px;min-width:0}
+.simpSummary>.heartSectionLabel{margin:12px 0 0;font-size:.75rem;line-height:1.3}
+.simpSummary>.simpSummaryContext{margin:0;font-size:.8rem}
+.simpSummary>.tiles{margin:0;gap:8px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.simpSummary>.tiles:empty{display:none}
+.simpSummary>.tiles>div{display:flex;flex-direction:column-reverse;align-items:center;justify-content:center;text-align:center;padding:10px 5px;min-width:0;border-radius:12px;font-size:.75rem;color:var(--wood-muted);gap:4px;line-height:1.3;background:#263229}
+.simpSummary>.tiles>div>b{font-size:1.05rem;color:#e1e4d7;margin:0;font-variant-numeric:tabular-nums;overflow-wrap:anywhere;max-width:100%}
+.questdone .simpSummary>.tiles>div{background:#1c2921}
+.simpSummary .simpSummaryBlock{padding:0;background:transparent;border-radius:0;margin:0}
+.simpSummary .simpKV{padding:6px 0;align-items:baseline;gap:8px}
+.simpSummary .simpKV>b{text-align:right;min-width:0;overflow-wrap:anywhere;font-size:.9rem}
+.simpSummary .apRewards{margin:2px 0;gap:5px;justify-content:center}
+.simpSummary .apRewards>span{padding:4px 3px;background:transparent;font-size:.8rem}
+.simpSummary .apRewards .woodXP{color:#d5bb78;font-weight:600}
+.simpSummary .simpReadExercise{margin:2px 0 8px}
+.simpSummary .simpReadExercise:last-child{margin-bottom:0}
+.simpSummary .chronNotes{margin:0;white-space:pre-wrap}
+.simpSummary details.simpSummaryBlock{padding:8px 0;border-top:1px solid #405044}
+.woodAscentMetrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;text-align:center}
+.woodAscentMetrics>div{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:5px;min-width:0}
+.woodAscentMetrics b{font-size:1.4rem;line-height:1.2;font-variant-numeric:tabular-nums}
+.woodAscentMetrics small{font-size:.77rem;line-height:1.3}
+.woodAscentFoot{justify-content:space-between;font-size:.8rem}
+.summitAscent{padding:var(--wood-pad);gap:12px}
+.simpVitals{grid-auto-rows:1fr}
+.simpVitals .simpVitalCard{min-height:110px;align-items:center;text-align:center;justify-content:center}
+.simpVitals[data-category=core] .simpVitalCard{min-height:136px}
+.woodVitalValue>span{display:block;width:100%;font-size:1.02rem}
+.woodVitalAnalytics label{margin:0 0 10px;display:block;font-size:.875rem}
+.woodVitalAnalytics select{min-height:44px;width:100%;margin-top:5px}
+.woodVitalAnalytics .lvChart{margin:12px 0 8px}
+.woodVitalHistory .ironHistoryOuter{margin:0;padding:0;border:0;background:transparent}
+.woodVitalHistory .lvCard{margin:10px 0 0!important;padding:12px 0 0!important;border:0;border-top:1px solid #405044;border-radius:0;background:transparent}
+.woodVitalHistory .lvCard .row{flex-wrap:wrap;gap:8px;justify-content:space-between}
+.woodVitalHistory .lvCard .row>small{font-size:.75rem}
+.woodVitalHistory .lvCard .row>button{flex:1;min-width:0}
+.woodVitalHistory .lvCard>small{overflow-wrap:anywhere}
+.woodVitalHistory .ironHistoryOuter>summary{padding:0}
+
+.simpSummary .woodSummaryPR .prlist{margin:8px 0 0}.simpSummary .woodSummaryPR .prcard:last-child{margin-bottom:0}
