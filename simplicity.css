@@ -273,3 +273,108 @@ button,summary,[role=button],.toolcard{-webkit-tap-highlight-color:transparent;}
 
 /* Final assembly: distinct subsections, not an inset exercise card. */
 .woodBuilderSubgroup{background:#19261e;border-radius:12px;padding:12px;margin:0 0 8px;min-width:0}.woodBuilderSubgroup>small{display:block;color:var(--wood-muted);margin:0 0 8px}.woodBuilderSubgroup label:last-child{margin-bottom:0}.woodTemplateReadBody>.primary{margin-top:12px}.woodTemplateReadBody .enginePreviewWise{margin:12px 0 0}
+
+/* v1.5.7 – The Polished Potato. Scoped overrides for the real mobile layout. */
+#app section.woodCheck{padding:0!important;margin-bottom:var(--wood-gap);min-height:0}
+#app .woodCheckHead{padding:10px 12px!important;min-height:66px;gap:4px}
+#app section.heartMentor{padding:12px!important;min-height:0}
+#app .heartMentorRow{gap:10px;align-items:center!important;flex-wrap:nowrap}
+#app .heartMentorAvatar{width:38px;height:38px;flex:0 0 38px;font-size:23px}
+#app .heartMentorRow .fancycopy{flex:1;min-width:0;margin:0;gap:3px}
+#app .heartMentorRow p{margin:0 0 3px;line-height:1.35;font-size:15px}
+#app .heartMentorRow small{font-size:13px;line-height:1.4}
+/* Weekly Quest Log: same hierarchy as other expandable cards. */
+#app .woodWeekly>summary{justify-content:flex-start;gap:12px;min-height:44px;text-transform:none;font-weight:400}
+#app .woodWeekly>summary>.ico{flex:0 0 24px;width:24px;height:24px}
+#app .woodWeekly>summary>.polishWeekTitle{flex:1;min-width:0;align-items:flex-start;text-align:left;gap:3px;margin:0}
+#app .polishWeekTitle b{font-size:16px;font-weight:600;line-height:1.3}
+#app .polishWeekTitle small{font-size:13px;line-height:1.3;font-weight:400}
+#app .woodWeekly>summary::after{flex:none;margin-left:auto}
+#app .woodWeekly .woodWeekEntries>.woodPlanAdd{display:block;width:100%;margin:2px 0 10px!important;padding:7px 10px!important;min-height:36px!important;border:1px solid #526b4a!important;border-radius:9px;background:#24382c;font-size:13px;line-height:1.35;text-align:center}
+#app .woodWeekDay:last-of-type .woodPlanAdd{margin-bottom:4px!important}
+#app .polishWeekLocked{flex:0 0 40px;display:grid;place-items:center;min-height:44px;opacity:.35;color:var(--wood-muted)}
+#app .woodWeekly .woodWeekEntries>.weekrow,#app .woodWeekly .woodWeekEntries>.weekchallenge{min-height:52px;padding:7px 0!important}
+#app .woodWeekly .woodWeekEntries>.weekchallenge{padding-top:7px!important}
+#app .woodWeekly .woodWeekEntries>.weekrow:last-child,#app .woodWeekly .woodWeekEntries>.weekchallenge:last-child{padding-bottom:7px!important}
+#app .woodWeekly .polishWildFold{background:#19261e;border:0;border-radius:12px;padding:12px;margin:12px 0 0}
+#app .polishWildFold>summary{display:flex;align-items:center;gap:10px;padding:0;min-height:44px}
+#app .polishWildFold>summary>.ico{width:22px;height:22px;flex:none;color:var(--wood-muted)}
+#app .polishWildFold>summary>span{flex:1;min-width:0}
+#app .polishWildFold>summary b{font-size:15px}
+#app .polishWildFold .workshop-fold-body{padding:0;margin-top:10px}
+.polishWildPool{display:grid;gap:10px}
+.polishWildGroup{background:#171f1a;border-radius:10px;padding:10px;display:grid;gap:8px;min-width:0}
+.polishWildGroup>small,.polishWildPool>small{font-size:12px;line-height:1.4;color:var(--wood-muted)}
+.polishWildGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.polishWildGrid button{min-width:0;min-height:42px;padding:7px 4px;margin:0;font-size:12px;line-height:1.25;white-space:normal;overflow-wrap:anywhere;border-radius:8px;background:#24382c}
+.polishWildGrid button[aria-pressed=true]{background:#526b4a;color:#e1e4d7}
+.polishWildGrid .polishWildFull{grid-column:1/-1}
+.polishPicker .polishPickerBody{display:grid;gap:14px}
+.polishPickerGroup{display:grid;gap:5px}
+.polishPickerGroup>small{margin:0 0 3px;font-size:12px;font-weight:400;color:#b4c6a9}
+.polishPicker .polishPickerGroup>.woodMenuAction{background:#19261e;border-radius:10px;padding:10px;gap:10px;min-height:48px}
+.polishPicker .woodMenuAction .fancycopy{flex:1;min-width:0;gap:3px;text-align:left}
+.polishPicker .woodMenuAction .fancycopy b{font-size:14px;font-weight:600;line-height:1.35}
+.polishPicker .woodMenuAction .fancycopy small{font-size:12px}
+.polishPicker .woodMenuAction>.ico:last-child{width:15px;height:15px;flex:0 0 15px}
+/* Template preview and workshop rows. */
+#app .woodTemplateReadBody .enginePreviewWise{background:#19261e;padding:12px;border-radius:12px;margin:12px 0 0;border:0}
+#app .woodTemplateReadBody .enginePreviewWise>summary{padding:0;min-height:40px}
+#app .woodTemplateReadBody .enginePreviewWiseBody{padding-top:8px;margin-top:8px}
+#app .workshop-fold-body .polishChallengeRow{background:#19261e!important;border:0;border-radius:12px;margin:6px 0 0!important;padding:9px 10px!important;min-height:58px}
+#app .workshop-fold-body .polishChallengeRow .woodReadOpen{padding-right:52px!important;min-height:40px}
+#app .workshop-fold-body .polishChallengeRow .woodReadOpen>.ico:last-child{right:10px}
+#app .workshop-fold-body .polishChallengeRow>.woodDirectAction{right:22px}
+#app .woodRitualLabel+section{margin-top:0!important}
+#app .woodRitualForm>.woodRitualLabel{margin-bottom:8px!important}
+/* Match the standard compact metric grid rather than the old tall core tiles. */
+#app .simpVitals .simpVitalCard,#app .simpVitals[data-category=core] .simpVitalCard{min-height:110px;padding:10px 6px;margin:0!important;gap:4px;border-radius:15px;justify-content:center;text-align:center;align-items:center}
+#app .simpVitals .simpVitalCard>.ico{width:22px;height:22px;flex:none}
+#app .simpVitals .simpVitalCard>small{font-size:12px;line-height:1.3}
+#app .simpVitals .simpVitalCard .woodVitalValue{font-size:20px;line-height:1.15}
+#app .simpVitals{gap:8px;margin-top:0}
+#app .woodAgeCard{padding:12px;margin-top:10px}
+#app .woodAgeCard .simpAge{padding:4px 0 0;gap:4px}
+#app .masteryRadar{padding:10px 12px!important}
+#app .masterySpider{max-height:246px;max-width:100%;height:auto}
+#app .masteryRadarLegend{margin:0 0 8px}
+#app .masteryRadar .woodSwitchRow{min-height:38px;margin-top:4px}
+/* Chronicle: correct PR card nesting and make round log independently expandable. */
+#app .simpSummary details.woodChronPR{background:#263229;border:1px solid #796c48;border-radius:12px;padding:10px 12px;margin:3px 0;min-width:0}
+#app .woodChronPR>summary{min-height:36px;padding:0;gap:8px}
+#app .woodChronPR>summary>.ico:first-child{color:#d5bb78;flex:0 0 20px;width:20px;height:20px;transform:none}
+#app .woodChronPR>summary .fancycopy{flex:1;min-width:0}
+#app .woodChronPR .prlist{display:grid;gap:8px;margin:10px 0 0}
+#app .woodChronPR .prcard{background:#19261e;border:0;border-radius:10px;padding:10px 12px;margin:0;gap:3px}
+#app .woodChronPR .prcard h3{margin:3px 0;font-size:17px}
+#app .polishRoundLog,#app .polishRound{background:#263229;padding:9px 10px;border:0;border-radius:10px;margin:0;min-width:0}
+#app .polishRoundLog>summary,#app .polishRound>summary{display:flex;align-items:center;justify-content:space-between;gap:8px;list-style:none;padding:0;min-height:40px;cursor:pointer}
+#app .polishRoundLog>summary::-webkit-details-marker,#app .polishRound>summary::-webkit-details-marker{display:none}
+#app .polishRoundLog>summary::after,#app .polishRound>summary::after{display:none}
+#app .polishRoundLog>summary>.ico,#app .polishRound>summary>.ico{width:18px;height:18px;flex:none}
+#app .polishRoundLog[open]>summary>.ico,#app .polishRound[open]>summary>.ico{transform:rotate(180deg)}
+#app .polishRoundLog .polishRound{background:#19261e;margin:6px 0 0;padding:8px 10px}
+#app .polishRound .simpKV{display:flex;flex-wrap:nowrap;justify-content:space-between}
+/* Hall of Fame: one visible shared accent per group, no collapsible categories. */
+#app .simpHofGroup{margin:20px 0 0}
+#app .simpHofHeading{font-weight:400;font-size:13px;line-height:1.35;color:#b4c6a9;margin:0 0 8px}
+#app .simpHofHeading>small{font-size:inherit;font-weight:400}
+#app .simpHofGroup .hofGrid{background:#263229;border-radius:17px;padding:10px;margin:0;gap:7px}
+#app .simpHofGroup .hofGrid button.hofBadge{background:transparent!important;padding:7px 3px;gap:4px;border-radius:10px}
+#app .simpHofGroup .hofEmblem{width:60px;height:67px}
+#app .simpHofGroup .hofDetail{background:#19261e;margin:0;grid-column:1/-1}
+/* Campfire and backup. Avoid padding a transparent wrapper around metric cards. */
+#app > section.woodFireOverview{padding:0!important;margin:0 0 var(--wood-gap)!important;background:transparent!important;border:0}
+#app .woodFireOverview .heartTiles{margin:0!important;gap:8px}
+#app .woodFireOverview .heartTiles>div{margin:0;text-align:center;padding:12px 6px}
+#app .woodProfileSwitch .polishProfileControl{display:block;position:relative;width:46px;height:28px;flex:0 0 46px}
+#app .woodProfileSwitch .polishProfileControl input[type=checkbox]{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;min-width:0!important;min-height:0!important;margin:0!important;padding:0!important;opacity:0!important;z-index:1;cursor:pointer}
+#app .woodProfileSwitch .polishProfileTrack{display:block;width:46px;height:28px;border:1px solid #526b4a;border-radius:20px;background:#171f1a;padding:3px;pointer-events:none}
+#app .woodProfileSwitch .polishProfileTrack i{display:block;width:20px;height:20px;background:#899f80;border-radius:50%}
+#app .woodProfileSwitch input:checked+.polishProfileTrack{background:#526b4a}
+#app .woodProfileSwitch input:checked+.polishProfileTrack i{transform:translateX(17px);background:#e1e4d7}
+#app .woodProfileSwitch input:focus-visible+.polishProfileTrack{outline:2px solid #b4c6a9;outline-offset:3px}
+#app button.woodDataAction{border:0!important;border-radius:12px;padding:11px 12px;margin:8px 0;background:#19261e!important;min-height:58px;gap:10px}
+#app button.woodDataAction .fancycopy{flex:1;min-width:0;text-align:left;gap:3px}
+#app button.woodDataAction .fancycopy b{font-size:15px;line-height:1.3}
+#app button.woodDataAction .fancycopy small{font-size:12px;line-height:1.35}
