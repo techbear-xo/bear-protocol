@@ -206,3 +206,70 @@ button.timerswitch[role=switch][aria-checked=true] > span {transform:translateX(
 :where(button,a,summary,[role="button"],[tabindex]):focus{outline:none}
 :where(button,a,summary,[role="button"],[tabindex],input,select,textarea):focus-visible{outline:2px solid #899f80;outline-offset:2px}
 html.woodPointer :is(button,a,summary,[role="button"],[tabindex]):focus:not(:is(input,textarea,select,[contenteditable="true"])){outline:none!important;box-shadow:none!important}
+
+/* Woodland Council XVIII – compact, manually opened Daily Check-in. */
+#app > .woodCheck{padding:0;overflow:hidden}
+.woodCheckHead{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) 18px;gap:6px;align-items:center;width:100%;margin:0;padding:13px 15px;border:0;border-radius:var(--wood-card-radius,17px);background:transparent;text-align:center;min-height:74px}
+.woodCheckHead:focus-visible{outline:2px solid #b4c6a9;outline-offset:-3px}
+.woodCheckValue{display:flex;flex-direction:column;align-items:center;gap:3px;min-width:0}
+.woodCheckEmoji{font-size:23px;line-height:1.3;color:#b4c6a9}
+.woodCheckValue small{font-size:12px;line-height:1.2;color:#b4c6a9}
+.woodCheckHead>.ico{width:18px;height:18px;color:#b4c6a9}
+.woodCheckHead[aria-expanded=true]>.ico{transform:rotate(180deg)}
+#woodCheckBody{border-top:1px solid #405443;margin:0 16px;padding:14px 0 16px}
+#woodCheckBody[hidden]{display:none}
+@media(max-width:350px){.woodCheckHead{padding:12px 10px;gap:4px}.woodCheckValue small{font-size:11px}#woodCheckBody{margin:0 12px}}
+
+/* Settings: same switch grammar, native checkbox semantics within profile form. */
+.woodProfileSwitch{display:flex!important;align-items:center;justify-content:space-between;gap:12px;min-height:44px;margin:10px 0!important}
+.woodProfileSwitch input[type=checkbox]{appearance:none;-webkit-appearance:none;display:block;position:relative;flex:0 0 46px;box-sizing:border-box;width:46px;height:28px;min-width:46px;min-height:28px;margin:0;padding:3px;border:1px solid var(--wood-edge);border-radius:20px;background:#171f1a;cursor:pointer}
+.woodProfileSwitch input[type=checkbox]::before{content:"";display:block;width:20px;height:20px;border-radius:50%;background:#899f80;position:absolute;left:3px;top:3px}
+.woodProfileSwitch input[type=checkbox]:checked{background:var(--wood-edge)}
+.woodProfileSwitch input[type=checkbox]:checked::before{background:#e1e4d7;transform:translateX(17px)}
+.woodProfileSwitch input[type=checkbox]:focus-visible{outline:2px solid #b4c6a9;outline-offset:3px}
+/* Woodland Councils II */
+.woodRitualLibraryRow{gap:10px;align-items:center}.woodRitualLibraryRow>.ico{flex:none;width:24px;height:24px}.woodRitualLibraryRow .fancycopy{min-width:0;flex:1;overflow-wrap:anywhere}.woodRitualLibraryRow .timerswitch{flex:none}.woodRitualLibraryRow .woodDirectAction{position:static;transform:none;flex:none;width:35px;padding:4px}.woodRitualLibraryGroup .woodRitualLibraryRow+.woodRitualLibraryRow{border-top:1px solid #405447}.woodChallengeMove .woodBuilderHead{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}.woodChallengeMove .woodDirectAction{position:static;transform:none;flex:none}.woodPlanAdd{margin:8px 0 0;padding:8px;font-size:.84rem}.woodChallengeAP>section{margin:8px 0 0;background:transparent;padding:0}.woodWeekEditing .weekchallenge .woodDirectAction{position:static;transform:none;flex:none}.woodChallengeMove .fancycopy{min-width:0}
+
+/* Woodland analytics: one chart surface, domain-specific accents. */
+.woodAnalytics {--wood-chart:#b4c6a9}
+.woodIron{--wood-chart:#cf9a83}.woodEngine{--wood-chart:#8aafcf}.woodAcademy{--wood-chart:#b69bd4}.woodWild{--wood-chart:#83b88a}
+.woodAnalytics .ironChart,.woodAnalytics .lvChart{background:#19271e;border-radius:12px;padding:8px 4px;box-sizing:border-box;margin:12px 0;max-width:100%}
+.woodAnalytics .ironChart .woodSeries{stroke:var(--wood-chart)}
+.woodAnalytics .ironChart .woodPoint,.woodAnalytics .ironChart .woodBar{fill:var(--wood-chart)}
+.woodAnalyticsSelectors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;align-items:end}
+.woodAnalyticsSelectors>label{min-width:0;margin:0 0 10px}.woodAnalyticsSelectors select{min-width:0;width:100%;text-overflow:ellipsis;font-size:.875rem}
+.woodSideLegend{display:flex;justify-content:center;gap:18px;font-size:.8rem;color:#b4c6a9}.woodSideLegend span{display:flex;gap:6px;align-items:center}.woodSideLegend i{width:24px;border-top:2px solid var(--wood-chart)}.woodSideLegend i.dashed{border-top-style:dashed}
+.woodVitalReadOnly{margin:0;cursor:default}.woodVitalAnalytics .woodVitalHistory{border-top:1px solid #405044;margin-top:12px;padding-top:12px}
+.woodAgeCard{margin-top:12px}.woodAgeHead{display:flex;justify-content:space-between;align-items:center;gap:10px}.woodAgeHead h3{margin:0}.woodAgeInfo{width:40px;height:40px;padding:8px;display:grid;place-items:center;flex:none}.woodAgeCard .simpAge{padding:10px 0 4px}.woodAgeCard .simpAge small{color:#b4c6a9}
+
+/* v1.5.6-dev.4 — read-only history, compact filter and reflection. */
+#app .woodUndo{background:transparent;border:0;color:var(--wood-muted);display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:44px;font-size:13px;margin:0 0 8px;padding:8px}.woodUndo .ico{width:18px;height:18px}
+#app .chronFilters>summary,.woodChronExercise>summary,.woodChronPR>summary{display:flex;align-items:center;justify-content:space-between;gap:10px;cursor:pointer;list-style:none;padding:4px 0;min-height:44px}.chronFilters>summary::-webkit-details-marker,.woodChronExercise>summary::-webkit-details-marker,.woodChronPR>summary::-webkit-details-marker{display:none}.chronFilters>summary::after,.woodChronExercise>summary::after,.woodChronPR>summary::after{display:none}.chronFilters>summary .ico,.woodChronExercise>summary .ico,.woodChronPR>summary .ico{flex:0 0 18px;width:18px;height:18px}.chronFilters[open]>summary .ico,.woodChronExercise[open]>summary .ico,.woodChronPR[open]>summary .ico{transform:rotate(180deg)}
+#app .woodChronCheck,#app .chronRituals{background:#19261e;border-radius:12px;padding:12px;margin:8px 0 0}#app .woodChronCheck .row{padding:7px 0;justify-content:space-between;gap:8px}#app .woodChronCheck .row+.row{border-top:1px solid #405044}#app .woodChronCheck .row small{text-align:right;color:var(--wood-text)}
+.woodChronExercise{background:#263229;border-radius:10px;padding:4px 10px;margin:6px 0}.woodChronExercise[open]>.simpReadExercise{border-top:1px solid #405044;padding-top:6px}.woodChronPR .prlist>small:first-child{display:none}.woodChronPR{border:1px solid #827044}.woodChronPR>summary b{color:#d5bb78}.woodChronPR>summary .ico{color:#d5bb78}
+#app .woodFireOverview{background:transparent;border:0;padding:0}#app .woodFireOverview .heartTiles>div{background:#263229;border-radius:12px;padding:12px;text-align:left}#app .woodFireField{background:#19261e;border-radius:12px;padding:12px;margin:10px 0}#app .woodFireField textarea{min-height:60px;resize:none;overflow:hidden}#app .woodFireField label{margin-bottom:0}
+
+/* Woodland interaction system: no layout shift, no dimming for action menus. */
+.woodFloatingMenu{position:fixed;inset:auto;margin:0;box-sizing:border-box;width:max-content;min-width:176px;max-width:calc(100vw - 16px);padding:6px;background:#263229;color:#e1e4d7;border:1px solid #506452;border-radius:12px;box-shadow:0 10px 24px #0006;overflow:auto;overscroll-behavior:contain;z-index:10000;animation:woodMenuIn .12s ease-out;}
+.woodFloatingMenu::backdrop{background:transparent;pointer-events:none}
+.woodFloatingMenu .woodMenuAction,.woodSelectionDialog .woodMenuAction{display:flex;align-items:center;text-align:left;gap:10px;width:100%;min-height:44px;padding:8px 10px;margin:0;border:0;border-radius:7px;background:transparent;color:inherit;font:inherit;white-space:normal;overflow-wrap:anywhere;}
+.woodFloatingMenu .woodMenuAction .ico,.woodSelectionDialog .woodMenuAction .ico{flex:0 0 20px;width:20px;height:20px;color:#b4c6a9}
+.woodFloatingMenu .woodMenuDanger,.woodSelectionDialog .woodMenuDanger{color:#d9a09a;border-top:1px solid #405443;border-radius:0;margin-top:3px;}
+.woodFloatingMenu .woodMenuDanger .ico,.woodSelectionDialog .woodMenuDanger .ico{color:inherit}
+.woodFloatingMenu .woodMenuAction:active,.woodFloatingMenu .woodMenuAction:focus-visible,.woodSelectionDialog .woodMenuAction:active{background:#344334}
+.woodSharedDialog{box-sizing:border-box;width:calc(100% - 32px);max-width:440px;max-height:calc(100dvh - 40px);overflow:auto;background:#263229;color:#e1e4d7;border:1px solid #506452;border-radius:16px;padding:16px;}
+.woodSharedDialog::backdrop,.favoriteDialog::backdrop{background:#0009}
+.woodDialogHead{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 12px}.woodDialogHead h3{margin:0;font-size:18px;line-height:1.3;overflow-wrap:anywhere;}
+.woodSharedDialog p{margin:0 0 16px;white-space:pre-wrap;overflow-wrap:anywhere;color:#b4c6a9;line-height:1.45;}
+.woodDialogActions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;}.woodDialogActions button{margin:0;min-height:44px;white-space:normal;overflow-wrap:anywhere;}
+.woodDialogSecondary,.woodDialogDestructive{background:#22372b;border:1px solid #526b4a;color:#e1e4d7;border-radius:10px;}.woodDialogDestructive{color:#d9a09a;border-color:#a87770;}
+.woodDialogClose{flex:0 0 44px;width:44px;height:44px;font-size:24px;padding:0;margin:0;border:0;color:#b4c6a9;background:transparent;}
+.woodFloatingMenu button:focus-visible,.woodSharedDialog button:focus-visible,.favoriteDialog button:focus-visible{outline:2px solid #b4c6a9;outline-offset:1px;box-shadow:none;}
+button,summary,[role=button],.toolcard{-webkit-tap-highlight-color:transparent;}button:focus:not(:focus-visible),summary:focus:not(:focus-visible){outline:none;box-shadow:none;}button:focus-visible,summary:focus-visible{outline:2px solid #b4c6a9;outline-offset:2px;}
+@keyframes woodMenuIn{from{opacity:0;transform:translateY(-3px)}to{opacity:1;transform:translateY(0)}}@media(prefers-reduced-motion:reduce){.woodFloatingMenu{animation:none}}
+
+/* Woodland finishing touches */
+.woodSummitCurrentProgress{justify-content:space-between;align-items:baseline;margin:12px 0 8px}.summitStory{font-style:italic}.summitDetailStats>div+div{border-top:1px solid rgba(180,198,169,.14);padding-top:8px}.summitDetailStats>div{padding-bottom:4px}.hofGrid,.summitGrid{gap:10px}.woodWonderActions{justify-content:flex-end}.woodDataAction{background:#19271e!important}.woodPrivacyDanger{color:#d9a09a!important;border-color:#a87770!important}.heartObject{object-fit:contain;max-height:112px}.heartPanel .woodDirectAction{flex-shrink:0}
+
+/* Final assembly: distinct subsections, not an inset exercise card. */
+.woodBuilderSubgroup{background:#19261e;border-radius:12px;padding:12px;margin:0 0 8px;min-width:0}.woodBuilderSubgroup>small{display:block;color:var(--wood-muted);margin:0 0 8px}.woodBuilderSubgroup label:last-child{margin-bottom:0}.woodTemplateReadBody>.primary{margin-top:12px}.woodTemplateReadBody .enginePreviewWise{margin:12px 0 0}
