@@ -378,3 +378,25 @@ button,summary,[role=button],.toolcard{-webkit-tap-highlight-color:transparent;}
 #app button.woodDataAction .fancycopy{flex:1;min-width:0;text-align:left;gap:3px}
 #app button.woodDataAction .fancycopy b{font-size:15px;line-height:1.3}
 #app button.woodDataAction .fancycopy small{font-size:12px;line-height:1.35}
+
+/* v1.5.7.1 — even week rhythm and compact selection / age card. */
+#app .woodWeekly .woodWeekDay,#app .woodWeekly>.woodWeekDay:last-child{padding:0;align-items:start}
+#app .woodWeekly .woodWeekEntries>.weekrow,#app .woodWeekly .woodWeekEntries>.weekchallenge,#app .woodWeekly>.woodWeekDay:last-child .woodWeekEntries>:last-child:not(.woodPlanAdd){box-sizing:border-box;min-height:60px;padding:8px 0!important;align-items:center}
+#app .woodWeekly .woodWeekDay .weekDayStamp{height:60px;box-sizing:border-box;padding:0;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:1px;position:relative}
+#app .woodWeekly .weekDayStamp i{position:absolute;bottom:2px;left:50%;transform:translateX(-50%)}
+#app .woodWeekly .woodWeekEntries>.woodPlanAdd,#app .woodWeekly .woodWeekDay:last-of-type .woodPlanAdd{margin:2px 0 8px!important}
+.polishSidePicker{max-width:380px;max-height:min(65dvh,440px);padding:14px;overflow:hidden}
+.polishSidePicker[open]{display:flex;flex-direction:column}
+.polishSidePicker .woodDialogHead{flex:0 0 auto;margin:0 0 10px;gap:6px}
+.polishSidePicker .woodDialogHead h3{flex:1;font-size:16px;min-width:0}
+.polishSidePicker .polishSideBack[hidden]{display:none!important}
+.polishSidePicker .polishSideBody{min-height:0;overflow:auto;overscroll-behavior:contain;display:grid;gap:6px}
+.polishSidePicker .polishSideBody>.woodMenuAction{background:#19261e;border-radius:10px;padding:9px 10px;min-height:44px}
+#app .woodAgeCard.woodAgeCompact{padding:10px 12px!important;margin:8px 0 0!important;min-height:0}
+#app .woodAgeCompact .woodAgeHead{gap:8px;min-height:36px}
+#app .woodAgeCompact .woodAgeHead>.ico{width:22px;height:22px;color:var(--wood-muted);flex:none}
+#app .woodAgeCompact .woodAgeHead h3{font-size:16px;flex:1;margin:0}
+#app .woodAgeCompact .woodAgeInfo{width:36px;height:36px;min-height:36px;padding:7px;margin:0;background:transparent;border:0}
+#app .woodAgeCompact .woodAgeValue{display:flex;align-items:center;gap:10px;padding:0 0 2px;min-height:28px}
+#app .woodAgeCompact .woodAgeValue b{color:#d5bb78;font-size:22px;line-height:1.2;white-space:nowrap}
+#app .woodAgeCompact .woodAgeValue small{font-size:12px;line-height:1.3;color:#b4c6a9;margin:0}
