@@ -475,3 +475,8 @@ body button.bearBackButton {
 }
 body button.bearBackButton>svg.ico[data-bear-chevron="left"]{margin:0;display:block;transform:none;}
 body button.bearBackButton:focus-visible{outline:2px solid #b4c6a9;outline-offset:3px;}
+
+/* v1.5.7.8 — The Woodland Identity. Historical ritual heading and shared bear mark. */
+#app .chronRituals>.chronRitualHeading{display:block;margin:0 0 8px;}
+#app .littleFooter .woodlandBearLogo{display:block;width:64px;height:64px;object-fit:contain;}
+#app .littleAboutPage .littleFooter .woodlandBearLogo{width:80px;height:80px;}
