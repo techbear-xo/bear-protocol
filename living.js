@@ -81,7 +81,7 @@ const lvMenu=(n,d,i,v,id='')=>`<button class="toolcard chronMenu" onclick="lvOpe
 const lvBtn=(n,a,cl='wide')=>`<button class="${cl}" onclick="${a}">${esc(n)}</button>`;
 function lvOpen(v,id='',edit=''){lvView=v;lvId=id;lvEdit=edit;lvHistoryLimit=10;lvLinkDraft=null;lvStopTimer();render();window.scrollTo(0,0)}
 function lvBack(v){if(v==='nerdy'){lvView='';nerdyView='home';render();window.scrollTo(0,0)}else lvOpen(v,['trial','history'].includes(v)?lvId:'')}
-const lvHead=(n,back,quote='')=>`<div class="chronSticky"><button class="chronBack" onclick="lvBack('${back}')">‹ Zurück</button></div><h2>${esc(n)}</h2>${quote?`<p class="muted heartQuote"><i>${esc(quote)}</i></p>`:''}`;
+const lvHead=(n,back,quote='')=>`<div class="chronSticky"><button aria-label="Zurück" class="bearBackButton chronBack" onclick="lvBack('${back}')">${bearChevron('left')}</button></div><h2>${esc(n)}</h2>${quote?`<p class="muted heartQuote"><i>${esc(quote)}</i></p>`:''}`;
 const lvInput=(n,label,v='',type='text',extra='')=>`<label>${esc(label)}<input name="${n}" type="${type}" value="${esc(v??'')}" ${extra}></label>`;
 const lvSel=(n,label,a,v)=>`<label>${esc(label)}<select name="${n}">${a.map(([k,t])=>`<option value="${esc(k)}" ${k===v?'selected':''}>${esc(t)}</option>`).join('')}</select></label>`;
 const lvText=(n,label,v='')=>`<label>${esc(label)}<textarea name="${n}" rows="2">${esc(v)}</textarea></label>`;

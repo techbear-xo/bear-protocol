@@ -464,3 +464,14 @@ body #app svg.ico[data-bear-chevron], body dialog svg.ico[data-bear-chevron], bo
    cards keep their own local inset, and compact/positioned action rows stay intact. */
 #app > .woodTemplateCard{padding-right:16px;}
 #app .woodCheckHead{padding-right:16px!important;}
+
+/* v1.5.7.7 — The Return of the Potato. Compact, accessible page navigation. */
+body button.bearBackButton {
+  display:inline-grid!important;place-items:center;box-sizing:border-box;
+  width:46px!important;height:46px!important;min-width:46px!important;min-height:46px!important;
+  max-width:46px!important;max-height:46px!important;flex:0 0 46px;
+  padding:0!important;margin:0;align-self:flex-start;
+  border:1px solid #526b4a;border-radius:10px;background:#24382c;color:#b4c6a9;
+}
+body button.bearBackButton>svg.ico[data-bear-chevron="left"]{margin:0;display:block;transform:none;}
+body button.bearBackButton:focus-visible{outline:2px solid #b4c6a9;outline-offset:3px;}
