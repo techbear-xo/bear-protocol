@@ -424,3 +424,24 @@ button,summary,[role=button],.toolcard{-webkit-tap-highlight-color:transparent;}
 #app .woodExerciseEditorHead h2{flex:1;min-width:0;}
 #app .woodExerciseEditorCard>.woodBuilderSubgroup:last-child{margin-bottom:0;}
 #app .woodExerciseEditorCard>.woodBuilderSubgroup[hidden]{display:none;}
+
+/* v1.5.7.4 — focused visual consistency fixes. */
+#app .woodWeekly:not(.woodWeekEditing)[open]{padding-bottom:5px}
+#app .chronDay:not([open])>summary .chronPencil{display:none!important}
+#app .heartMentorHeading{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:22px;position:relative}
+#app .heartMentorDismiss{display:grid;place-items:center;flex:0 0 36px;width:36px;height:36px;min-height:36px;border:0;background:transparent;color:var(--wood-muted);padding:0;margin:-7px 0}
+#app .heartMentorDismiss .ico{width:20px;height:20px;flex:none}
+#app .heartMentorActions{margin-top:10px;padding-top:8px}
+/* Use the same SVG arrow for every details summary, including formerly native markers. */
+#app details>summary.polishDisclosure{list-style:none}
+#app details>summary.polishDisclosure::-webkit-details-marker{display:none}
+#app details>summary.polishDisclosure::marker{content:''}
+#app details>summary.polishDisclosure::after{content:none!important;display:none!important}
+#app details>summary.polishDisclosureAppend{display:flex;align-items:center;gap:8px}
+#app details>summary .polishDisclosureArrow{width:20px!important;height:20px!important;flex:0 0 20px!important;display:inline-flex!important;align-items:center;justify-content:center;align-self:center;margin:0 0 0 auto!important;padding:0!important;color:var(--wood-muted);border:0!important;background:none!important;transform:none!important}
+#app details>summary .polishDisclosureArrow>.ico{width:20px!important;height:20px!important;flex:0 0 20px!important;stroke-width:1.7!important;transform:none!important}
+#app details[open]>summary .polishDisclosureArrow>.ico{transform:rotate(180deg)!important}
+#app details>summary .polishDisclosureArrow>.ico:only-child{color:inherit}
+#app .masteryChevron,#app .masteryChevron svg{width:20px!important;height:20px!important;flex:0 0 20px!important}
+#app :is(.heartSettingHead,.woodCheckHead,.heartDisclosure)>.ico:last-child{width:20px!important;height:20px!important;flex:0 0 20px!important;stroke-width:1.7!important;transform:none!important}
+#app :is(.heartSettingHead,.woodCheckHead,.heartDisclosure)[aria-expanded=true]>.ico:last-child{transform:rotate(180deg)!important}
