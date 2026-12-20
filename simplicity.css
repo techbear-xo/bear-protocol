@@ -445,3 +445,7 @@ button,summary,[role=button],.toolcard{-webkit-tap-highlight-color:transparent;}
 #app .masteryChevron,#app .masteryChevron svg{width:20px!important;height:20px!important;flex:0 0 20px!important}
 #app :is(.heartSettingHead,.woodCheckHead,.heartDisclosure)>.ico:last-child{width:20px!important;height:20px!important;flex:0 0 20px!important;stroke-width:1.7!important;transform:none!important}
 #app :is(.heartSettingHead,.woodCheckHead,.heartDisclosure)[aria-expanded=true]>.ico:last-child{transform:rotate(180deg)!important}
+
+/* v1.5.7.5 - same geometry and optical weight as polishDisclosureArrow. */
+#app button .polishChronicleArrow{width:20px!important;height:20px!important;flex:0 0 20px!important;display:inline-flex!important;align-items:center;justify-content:center;align-self:center;margin:0!important;padding:0!important;color:var(--wood-muted)!important;border:0!important;background:none!important;transform:none!important}
+#app button .polishChronicleArrow>.ico{width:20px!important;height:20px!important;flex:0 0 20px!important;stroke-width:1.7!important;transform:none!important;color:inherit!important}
