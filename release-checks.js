@@ -522,12 +522,12 @@ function polishSidePicker(title,groups){
 
 /* v1.5.7.4 — consistent disclosure indicators, no changes to open-state or navigation semantics. */
 const polish1574Render=render;
-render=function(){let result=polish1574Render();polish1574Disclosure();polish1575ChronicleNavigation();return result};
+render=function(){let result=polish1574Render();polish1574Disclosure();return result};
 function polish1574Disclosure(){
  for(let summary of app.querySelectorAll('details > summary')){
   if(summary.classList.contains('polishDisclosure'))continue;
   let arrow=summary.querySelector('.chronDayArrow,.chronChevron,.bossChevron,.wise-arrow,.woodFoldArrow,.woodLibraryChevron');
-  if(!arrow)arrow=[...summary.children].find(el=>el.matches('svg')&&el.querySelector('path')?.getAttribute('d')==='m6 9 6 6 6-6');
+  if(!arrow)arrow=[...summary.children].find(el=>el.matches('svg[data-bear-chevron=down],svg[data-bear-chevron=up]'));
   if(!arrow)arrow=[...summary.children].find(el=>el.tagName==='SPAN'&&['⌄','⌃','˅','˄'].includes(el.textContent.trim()));
   let marker=document.createElement('span');marker.className='polishDisclosureArrow';marker.setAttribute('aria-hidden','true');marker.innerHTML=ico('chevron-down');
   if(arrow)arrow.replaceWith(marker);else {summary.classList.add('polishDisclosureAppend');summary.append(marker)}
@@ -540,21 +540,3 @@ go=function(p){if(panel==='exercise-edit'&&app.querySelector('.woodExerciseForm'
 
 paths.woodMentorClose='<path d="m6 6 12 12M18 6 6 18"/>';
 
-/* v1.5.7.5 — matching navigation chevrons in Chronicles, without changing navigation. */
-function polish1575ChronicleNavigation(){
- if(page!=='CHRONICLES'&&page!=='HALL OF FAME')return;
- for(let card of app.querySelectorAll('button.toolcard,button.refPillarRow')){
-  let tail=card.lastChild;
-  while(tail&&tail.nodeType===3&&!tail.textContent.trim())tail=tail.previousSibling;
-  if(!tail)continue;
-  if(tail.nodeType===1&&tail.classList.contains('polishChronicleArrow'))continue;
-  let isLegacy=(tail.nodeType===3&&tail.textContent.trim()==='›')||
-    (tail.nodeType===1&&tail.matches('span')&&tail.textContent.trim()==='›');
-  let isSvg=tail.nodeType===1&&tail.matches('svg.ico')&&tail.querySelector('path')?.getAttribute('d')==='m9 6 6 6-6 6';
-  if(!isLegacy&&!isSvg)continue;
-  let marker=document.createElement('span');
-  marker.className='polishChronicleArrow';marker.setAttribute('aria-hidden','true');
-  marker.innerHTML=ico('chevron-right');
-  tail.replaceWith(marker);
- }
-}

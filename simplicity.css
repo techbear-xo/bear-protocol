@@ -446,6 +446,21 @@ button,summary,[role=button],.toolcard{-webkit-tap-highlight-color:transparent;}
 #app :is(.heartSettingHead,.woodCheckHead,.heartDisclosure)>.ico:last-child{width:20px!important;height:20px!important;flex:0 0 20px!important;stroke-width:1.7!important;transform:none!important}
 #app :is(.heartSettingHead,.woodCheckHead,.heartDisclosure)[aria-expanded=true]>.ico:last-child{transform:rotate(180deg)!important}
 
-/* v1.5.7.5 - same geometry and optical weight as polishDisclosureArrow. */
-#app button .polishChronicleArrow{width:20px!important;height:20px!important;flex:0 0 20px!important;display:inline-flex!important;align-items:center;justify-content:center;align-self:center;margin:0!important;padding:0!important;color:var(--wood-muted)!important;border:0!important;background:none!important;transform:none!important}
-#app button .polishChronicleArrow>.ico{width:20px!important;height:20px!important;flex:0 0 20px!important;stroke-width:1.7!important;transform:none!important;color:inherit!important}
+/* v1.5.7.6 – One Chevron to Rule Them All.
+   Same 20px SVG, color and stroke everywhere; direction comes from the shared icon.
+   Do not reset transform: open-state and positioned-card transforms remain functional. */
+body #app svg.ico[data-bear-chevron], body dialog svg.ico[data-bear-chevron], body svg.ico.bearChevron {
+  width:20px!important;height:20px!important;min-width:20px!important;min-height:20px!important;
+  max-width:20px!important;max-height:20px!important;flex:0 0 20px!important;
+  color:#b4c6a9!important;stroke-width:1.7!important;stroke-linecap:round!important;stroke-linejoin:round!important;
+  display:inline-block;vertical-align:middle;align-self:center;box-sizing:border-box;
+}
+#app :is(.woodExerciseArrow,.ritualLibraryArrow) {width:20px!important;flex:0 0 20px!important;}
+#app .tidyIcon:has(>svg[data-bear-chevron]){width:20px;height:20px;}
+#app .woodCheckHead{grid-template-columns:repeat(3,minmax(0,1fr)) 20px;}
+#app .toolcard>svg[data-bear-chevron]:last-child{margin-left:auto;}
+#app .woodLibraryChevron{width:20px;flex:0 0 20px;}
+/* Align equivalent full-width card headers to the Settings card inset. Nested
+   cards keep their own local inset, and compact/positioned action rows stay intact. */
+#app > .woodTemplateCard{padding-right:16px;}
+#app .woodCheckHead{padding-right:16px!important;}
