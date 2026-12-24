@@ -1,3 +1,16 @@
+BEAR / PROTOCOL v1.6.1 — THE WOODLAND DIALOGS
+
+- Bear Age: vertikale Innenabstände und Absatzabstände reduziert.
+- Woodland Mentor: beide Dialogansichten kompakter, einheitliche dunklere
+  Auswahlkarten ohne zusätzliche Icon-Flächen.
+- Bestehende Texte, Ratschläge, Interaktionen und Mastery-Regeln unverändert.
+- App-Version und Service-Worker-Cache aktualisiert.
+
+Vor dem Einspielen wie gewohnt ein JSON-Backup erstellen. Nach dem Update
+die App vollständig schließen und erneut öffnen.
+
+--- Release-Hinweise der v1.6.0 ---
+
 BEAR / PROTOCOL v1.6.0 — THE GRAND MASTERY REBALANCE
 RELEASE • Grundlage v1.5.7.9 (The Emergency Potato)
 
