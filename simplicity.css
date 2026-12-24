@@ -480,3 +480,16 @@ body button.bearBackButton:focus-visible{outline:2px solid #b4c6a9;outline-offse
 #app .chronRituals>.chronRitualHeading{display:block;margin:0 0 8px;}
 #app .littleFooter .woodlandBearLogo{display:block;width:64px;height:64px;object-fit:contain;}
 #app .littleAboutPage .littleFooter .woodlandBearLogo{width:80px;height:80px;}
+/* The Grand Mastery Rebalance — deliberately small UI adjustments. */
+#app .grandRecovering{display:inline-flex;gap:4px;align-items:center;margin-left:12px;color:#b4c6a9}
+#app .grandRecovering .ico{width:13px;height:13px}
+#app .grandMentorActions{display:inline-flex;align-items:center;gap:3px;flex-shrink:0;margin-left:auto}
+#app .grandMentorAsk{display:grid;place-items:center;flex:0 0 36px;width:36px;height:36px;min-height:36px;border:0;background:transparent;color:var(--wood-muted);padding:0;margin:-7px 0}
+#app .grandMentorAsk .ico{width:23px;height:23px}
+.grandMentorDialog .grandMentorIntro{text-align:center;margin:6px 0 10px}.grandMentorDialog .grandMentorIntro .heartEmoji{display:inline-grid;place-items:center;width:44px;height:44px}.grandMentorDialog .grandMentorIntro p{margin:8px 0}
+.grandMentorDialog .grandMentorChoice{margin:5px 0;padding:10px 12px;min-height:48px;text-align:left}.grandMentorDialog .grandMentorAdvice{line-height:1.55;text-align:center;padding:8px 0;margin:10px 0 18px}.grandMentorDialog .wide{margin:5px 0}
+.grandAgeInfo p{font-size:14px;line-height:1.4;margin:8px 0 12px}.grandAgeInfo small{font-size:12px}
+#app.grandChallenges .workshop-fold:not(.woodChallengeAP){padding:12px 14px!important;margin-bottom:9px!important}#app.grandChallenges .workshop-fold>summary{min-height:42px!important;padding:0!important}
+#app.grandLibrary #libresults>section,#app.grandLibrary #libresults>button,#app.grandLibrary #libresults>div{padding-top:10px!important;padding-bottom:10px!important;margin-bottom:9px!important}
+#app .simpSummary .tiles .grandDuration{grid-column:1 / -1}
+.grandRoundScroll{overflow-x:auto;max-width:100%;margin:8px 0}.grandRoundTable{border-collapse:separate;border-spacing:0;width:100%;font-size:13px;text-align:right}.grandRoundTable th,.grandRoundTable td{padding:9px 7px;border-bottom:1px solid #415044;white-space:nowrap}.grandRoundTable th:first-child{position:sticky;left:0;background:#253128;text-align:left;white-space:normal;min-width:100px;max-width:145px;font-weight:500;z-index:1}.grandRoundTable thead th{color:#b4c6a9;font-size:12px}

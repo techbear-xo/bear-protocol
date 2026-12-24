@@ -1,0 +1,67 @@
+BEAR / PROTOCOL v1.6.0 — THE GRAND MASTERY REBALANCE
+RELEASE • Grundlage v1.5.7.9 (The Emergency Potato)
+
+WICHTIG: Vor dem Einspielen ein JSON-Backup der bisherigen App anlegen.
+Dieses ZIP ist das reguläre Update-Paket für v1.6.0. Es ersetzt die frühere TEST-ZIP.
+Der vorhandene Speicherschlüssel bleibt unverändert. Die Trainings-, Ritual- und
+Hibernation-Einträge werden nicht gelöscht. Die Mastery wird chronologisch auf
+Basis der bestehenden Historie nach den neuen Regeln berechnet. XP, Current,
+Peak, Lifetime und daraus abgeleitete Achievements können sich deshalb auch für
+vergangene Einträge ändern. Bestehende Main-Quest-Cutover-Regeln bleiben erhalten.
+Vor dem Deployment sowohl das alte App-Paket als auch den JSON-Spielstand sichern.
+Nach dem Deployment die App vollständig schließen und erneut öffnen, damit der
+neue Service Worker übernehmen kann. Version unter Settings kontrollieren.
+Bei Problemen nicht den lokalen Spielstand löschen; zunächst Backup sichern.
+
+MASTERY
+- Alle fünf Attribute: Maintenance 10, Flourishing 20 AP in 10 aktiven Tagen.
+- STR/END/AGI zusätzlich 2 gezielte Trainingstage; gezielte AGI-Qualifizierung
+  bewusst erst im Circus Update. Vorhandene Academy-AP bleiben erhalten,
+  die alte separate Academy-Skill-DIS-Gutschrift entfällt.
+- DIS: 5 AP je Tag und gezielter Trainingsart; für Maintenance/Flourishing
+  maximal 10 je Art im Zeitfenster; Flourishing zusätzlich Steady Roots (2/3
+  vollständig aktive abgeschlossene Wochen, je >=2 gezielte Trainingstage).
+- VIT: Rest & Roam Montag für vollständig aktive Vorwoche (0/5/5/10/10/10/5/0
+  AP bei 0–7 Belastungstagen). Flourishing zusätzlich 5 AP aus Active Recovery
+  und 2 abgeschlossene Ruhetage. Recovery auch an Belastungstagen.
+- Übergangsdefinition fordernder Challenges: Animal Flow, Kettlebell Flow,
+  Calisthenics, WOD & Conditioning. Force, Engine und Boss mit realer Leistung
+  ebenfalls Belastungstage; andere Adventures/Challenges derzeit nicht.
+- Ritual-AP für Aufbau und Maintenance, nicht für Flourishing.
+- Academy, Challenges, Daily Adventures: AP einmal je Aktivitätstyp/Tag,
+  keine gemeinsamen AP-Limits; XP je Bereich max. 10/Tag. Challenge/Boss teilen
+  wie bisher den XP-Topf. Erste gültige Aufzeichnung gewinnt bei Wiederholungen.
+  Alte individuelle DIS-Zuordnungen in Challenges werden nicht mehr belohnt;
+  übrige AP-Zuordnung bleibt erhalten. Main-Quest-Tagesaggregation bleibt.
+- Maintenance verbraucht Beiträge einmal; Decay erst nach Schonfrist + 7 Tagen.
+- Recovering separat vom Aktivitätsstatus, +50% Boost nur STR/END/AGI.
+- Volle Hibernation-Tage pausieren Zeitfenster und schließen die Woche von VIT
+  und Steady Roots aus. Kurzes Umschalten genügt nicht. AP/XP pausieren sofort.
+- Historische Neuberechnung; Mastery Guide aktualisiert; bestehende Karten unverändert.
+
+FEINSCHLIFF
+- Woodland Mentor: Sprechblasen-Icon neben der Überschrift, 6 Themen / 18 lokale Ratschläge.
+- Boss Arena Schwerter, Weekly Quest Log Schriftrolle, Data & Privacy Schloss.
+- Challenge Archive eigener Abschnitt; Challenge-/Übungskarten kompakter.
+- Timed Circuit Quest Complete: Dauer breit, redundantes The Circuit entfernt,
+  scrollbares Rundenprotokoll. Chronicle-Detail bleibt unverändert.
+- Bear Age Info kompakter, Schließen-X; Berechnung unverändert.
+
+PRÜFUNG
+- JavaScript-Syntax aller Skripte und Inline-Blöcke geprüft.
+- 12 isolierte JavaScript-Tests der Reward-/Mastery-Logik bestanden.
+- Vier 52-Wochen-Modelle im früheren Testlauf ausgeführt; keine verbindliche
+  Balancing-Prognose für den individuellen Spielstand.
+- Chromium-DOM-Test mit vollständig eingebundenen App-Skripten und simuliertem
+  Local Storage: Start von v1.5.7.9 und v1.6.0, Mastery-Karten, Mentor-Dialog,
+  Challenge Archive, Migration und Restore eines künstlichen v1.5.7.9-Spielstands
+  mit 28 Aktivitäten und 28 Ritualtagen erfolgreich. Geprüfte Aktivitäten,
+  Einstellungen, Vorlagen und Pläne blieben erhalten, XP wurden neu berechnet.
+  Backup-Vorschau, Restore, Emergency-Snapshot und Versionsprüfung 1.6.0 bestanden.
+- Release-Korrekturen: XP beim ersten Start normalisieren; Wochen-VIT in
+  Achievements mit tatsächlicher AP-Höhe berücksichtigen; DIS-Tagesgrenze auch
+  bei älteren Main-Quest-Einträgen sicherstellen; deterministische Reihenfolge.
+- Grenzen: kein echter iPhone-/Safari-/PWA- oder Offline-Service-Worker-Test,
+  kein Zugriff auf den tatsächlichen persönlichen JSON-Spielstand. Die
+  Browser-Navigation zu lokalen Testseiten wurde durch die Umgebung blockiert;
+  der DOM-Test verwendet eingebettete Skripte und nachgebildeten Local Storage.
