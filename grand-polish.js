@@ -1,5 +1,5 @@
 /* Small woodland refinements, no new data fields. */
-paths.grandScroll='<path d="M6 3h12a3 3 0 0 1 3 3v2h-4V6a3 3 0 0 0-3-3M6 3a3 3 0 0 0-3 3v2h4v11a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-2H11v2a2 2 0 0 1-2 2M10 9h6m-6 4h6"/>';
+paths.grandScroll='<path d="M4 3h13a2 2 0 0 1 2 2v12M4 3a2 2 0 0 0-2 2v2a1 1 0 0 0 1 1h3M4 3a2 2 0 0 1 2 2v14a2 2 0 0 0 4 0v-1a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1a2 2 0 0 1-2 2H8M10 8h5m-5 4h5"/>';
 paths.grandLock='<rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 1 1 8 0v3m-4 4v3"/>';
 paths.grandChat='<path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5 9 9 0 0 1-4-.9L3 21l1.9-5.5A9 9 0 0 1 4 11.5 8.5 8.5 0 0 1 12.5 3 8.5 8.5 0 0 1 21 11.5Z"/><path d="M9 12h.01M12.5 12h.01M16 12h.01" stroke-width="2.5"/>';
 const grandMentorTopics=[

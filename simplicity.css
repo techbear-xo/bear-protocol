@@ -511,3 +511,6 @@ body button.bearBackButton:focus-visible{outline:2px solid #b4c6a9;outline-offse
 .grandMentorDialog .grandMentorAdvice{margin:8px 0 10px;padding:0;line-height:1.45;}
 .grandMentorDialog .wide{margin:4px 0;min-height:44px;}
 .grandMentorDialog .wide:last-child{margin-bottom:0;}
+
+/* v1.6.2 — Match the Weekly Quest Log icon/text gutter to training menu cards. */
+#app details.woodWeekly>summary.polishDisclosureAppend,#app details.woodWeekly>summary{gap:12px;}

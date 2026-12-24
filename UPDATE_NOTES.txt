@@ -1,3 +1,14 @@
+BEAR / PROTOCOL v1.6.2 — THE CROOKED SWORDS
+
+- Weekly Quest Log: Schriftrolle neu gezeichnet, Textabstand an Trainingskarten angeglichen.
+- Boss Battles: gekreuzte Schwerter mit sauberer Klingenüberlagerung, global einheitlich.
+- Keine Änderungen an Mastery, Belohnungen oder Datenspeicherung.
+- App-Version und Service-Worker-Cache aktualisiert.
+
+Vor dem Einspielen wie gewohnt ein JSON-Backup erstellen.
+
+--- Release-Hinweise der v1.6.1 ---
+
 BEAR / PROTOCOL v1.6.1 — THE WOODLAND DIALOGS
 
 - Bear Age: vertikale Innenabstände und Absatzabstände reduziert.

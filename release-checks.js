@@ -417,7 +417,7 @@ if(!paths.info)paths.info='<circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h
 /* v1.5.6-dev.4 — The Bear Remembers. Session UI only, existing historical transactions retained. */
 let woodCalendarDate='',woodCalendarOrigin=null,woodChronSession=false;
 paths.undo='<path d="M9 10 4 5m0 0v7m0-7h7M4 12c4-5 15-6 15 3a5 5 0 0 1-5 5h-3"/>';
-paths.swords='<path d="m14.5 17.5 3 3 3-3-3-3M13 19l6-6M3 3l2 7 11 11M3 3l7 2 4 4M10 15l-4 4M3 17l4 4 3-3M14 9l4-4 3-2-2 7-5 5"/>';
+paths.swords='<path d="M12 8 15 5 21 3 19 9 16 12M8 12l-2 2m6 2-2 2M4.5 12.5l7 7M8 16l-4 4m-1.5-1.5 3 3M3 3l6 2 9 9-4 4-9-9-2-6ZM12.5 19.5l7-7M16 16l4 4m-1.5 1.5 3-3"/>';
 function woodChronActive(){return page==='CHRONICLES'&&chronView==='daily'&&!heartView}
 function woodUndoAvailable(){let u=db.timeUndo;return !!(u&&!db.draft&&JSON.stringify(timeState())===u.after)}
 function woodForgetUndo(){if(!db.timeUndo)return;delete db.timeUndo;if(!safetyBootStage&&!safetyRestoreStage&&!safetyLocked)save()}
