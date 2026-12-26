@@ -180,8 +180,8 @@ html,body,body *{touch-action:manipulation}
 .enginePreviewWiseBody{border-top:1px solid #405443;margin-top:10px;padding-top:8px}
 .enginePreviewWiseBody p{font-size:14px;margin:6px 0;line-height:1.4;color:#b4c6a9}
 @media(max-width:350px){.liveStrengthCard{padding:6px 12px 12px}.liveStrengthCard>.set{grid-template-columns:13px repeat(3,minmax(0,1fr)) 30px 27px;gap:4px}.liveStrengthCard>.set>.check{width:30px}.liveStrengthCard>.set>.compact{width:27px}.enginePreviewPhaseHead>b{font-size:15px}}
-</style><link rel="stylesheet" href="heart.css"><link rel="stylesheet" href="living.css"><link rel="stylesheet" href="refinements.css"><link rel="stylesheet" href="simplicity.css"><script>
-const APP_VERSION='1.7.0';const key='bear-protocol-v01';const blank=()=>({logs:[],rituals:{},draft:null,title:null});let db, safetyBootRaw=null, safetyBootError='', safetyBootStage=true, safetyRestoreStage=false, safetyLocked=false;
+</style><link rel="stylesheet" href="heart.css"><link rel="stylesheet" href="living.css"><link rel="stylesheet" href="refinements.css"><link rel="stylesheet" href="simplicity.css"><link rel="stylesheet" href="bear-flow.css"><script>
+const APP_VERSION='1.7.1';const key='bear-protocol-v01';const blank=()=>({logs:[],rituals:{},draft:null,title:null});let db, safetyBootRaw=null, safetyBootError='', safetyBootStage=true, safetyRestoreStage=false, safetyLocked=false;
 try{safetyBootRaw=localStorage.getItem(key);db=safetyBootRaw===null?blank():JSON.parse(safetyBootRaw);if(!db||typeof db!=='object'||Array.isArray(db)||!Array.isArray(db.logs)||!db.rituals||typeof db.rituals!=='object'||Array.isArray(db.rituals))throw Error('Ungültiger lokaler Spielstand.');validateBackup(db)}catch(e){safetyBootError=e.message;db=blank()}
 window.addEventListener('error',e=>{if(safetyBootStage)safetyBootError=safetyBootError||e.message||'Fehler beim Start.'});
 function safetyWrite(k,value){if(value===null)localStorage.removeItem(k);else localStorage.setItem(k,value);if(localStorage.getItem(k)!==value)throw Error('Speicherprüfung fehlgeschlagen: '+k)}
