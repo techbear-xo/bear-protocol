@@ -66,3 +66,17 @@
 #app .flowVoiceSettings #flowVoiceHint{display:block;line-height:1.4}
 #app .flowVoiceSettings input[type=range]{--vol:50%;width:100%}
 #app .flowVoiceSettings>small:last-child{display:block;margin-top:8px}
+
+/* v1.7.3: Analytics uses the shared metric tiles and quiet sage progress bars. */
+#app .flowDistribution h3,#app .flowDiscoveryStats h3{margin:0 0 12px}
+#app .flowDistItem+.flowDistItem{margin-top:12px}
+#app .flowStatRow{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:6px;color:#b4c6a9;font-size:14px}
+#app .flowStatRow span{min-width:0;overflow-wrap:anywhere}
+#app .flowStatRow b{flex:none;text-align:right;font-variant-numeric:tabular-nums;color:#e1e4d7}
+#app .flowDistribution .bar,#app .flowDiscoveryStats .bar{height:7px}
+#app .flowDistribution .bar i,#app .flowDiscoveryStats .bar i{background:#b4c6a9;border-radius:999px}
+#app .flowMostPractised{display:flex;align-items:center;gap:10px}
+#app .flowMostPractised>.ico{flex:none;color:#b4c6a9}
+#app .flowMostPractised .fancycopy{min-width:0;overflow-wrap:anywhere}
+#app .flowDiscoveryStats>p{margin:0}
+#app .flowDiscoveryProgress{border-top:1px solid #415747;margin-top:14px;padding-top:12px}

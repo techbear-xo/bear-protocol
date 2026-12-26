@@ -34,3 +34,11 @@ Base: v1.7.1. UI-only refinement; no migration or changes to Flow content, spoke
 - Pose descriptions use single-open accordion behavior with native grouping and a click fallback.
 - Cache version updated. Finish active quests, export backup, deploy all files, close all app instances; do not clear site data.
 - Verified in embedded mobile Chromium (390x844) with mocked storage and speech: nested settings hidden by default, reveal, rate track update and persistence, duplicate filtering and selection, preview rate/URI, single-open pointer and keyboard behavior. No iOS or real speech/cache test. Custom prerecorded audio deferred until after real-world Flow content testing.
+
+BEAR / PROTOCOL v1.7.3 — THE NERDY POTATO
+Base: v1.7.2. Presentation-only changes; same storage key and no migration.
+- The Flowing Bear uses shared ironTiles and original metric icons: apwind for recorded flows, dumbbell for training days (as in Rhythm), timer for total practice, clock for mean practice. Average duration now uses the common HH:MM:SS format. Metric definitions and date filtering remain unchanged.
+- Flow Distribution uses aligned counts, spaced rows and sage bars; Most Practised Flow includes the activity icon, an explicit empty state and discovery progress bar.
+- Regular Flow achievements use First Steps (1), Flow Experience (4), Flow Discovery (3). Existing IDs, criteria, rarity, secret visibility and reward logic unchanged.
+- Cache version updated; finish active sessions, export backup, replace all release files together, close all app instances. Do not clear site data.
+- Verified in embedded mobile Chromium (390x844) with simulated local storage: zero and sample data, exact shared SVGs, layout, distribution, discovery, grouping, detail opening, and equality of all achievement properties except group, XP and AP against v1.7.2 in a synthetic scenario. iOS and actual service worker update not tested.
