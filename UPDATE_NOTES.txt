@@ -26,3 +26,11 @@ Base: v1.7.0 RC2. Same storage key and training/reward logic. No data migration.
 - Settings: Bear Flow Voice Guidance, available German voices, saved voice URI and rate, voice toggle and preview. Voice and rate selected once per new flow; if device does not report a German voice at start, use German system default for that run. Live mute controls flow audio for current run. Device availability and audible results are platform dependent.
 - Service worker cache updated. Finish any open training, export JSON backup, replace all files together, close all app instances to activate new cache. Do not clear site data.
 - Verification: syntax checks all JS files; unchanged Flow content and Mastery script byte-for-byte; embedded Chromium at 390x844 verified clean start, compact category/sequence layout, total duration, ring fill, start scroll position, voice controls and saved settings with mocked speech API, consistent voice selection after voice list changes, and confirmed abort without a log. Actual iOS voices, audio output, and service worker upgrade not verified here.
+
+BEAR / PROTOCOL v1.7.2 — THE WOODLAND POLISH
+Base: v1.7.1. UI-only refinement; no migration or changes to Flow content, spoken text, timer/reward logic, Mastery or achievements.
+- Voice Guidance is nested in the existing Timer & Sound accordion; speed slider uses the same visible progress track as signal volume.
+- Duplicate voiceURI values are removed. Distinct system IDs with identical names are labeled as variants; they may still sound the same. The OS determines availability. Existing saved URI and rate retained.
+- Pose descriptions use single-open accordion behavior with native grouping and a click fallback.
+- Cache version updated. Finish active quests, export backup, deploy all files, close all app instances; do not clear site data.
+- Verified in embedded mobile Chromium (390x844) with mocked storage and speech: nested settings hidden by default, reveal, rate track update and persistence, duplicate filtering and selection, preview rate/URI, single-open pointer and keyboard behavior. No iOS or real speech/cache test. Custom prerecorded audio deferred until after real-world Flow content testing.

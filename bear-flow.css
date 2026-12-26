@@ -57,3 +57,12 @@
 #app .flowVoiceSettings select{width:100%;min-height:44px;margin-top:6px;font-size:16px}
 #app .flowVoiceSettings label{font-size:14px;color:#b4c6a9}
 #app .flowVoiceSettings input[type=range]{width:100%}
+
+/* v1.7.2: Flow voice controls live inside Timer & Sound. */
+#app .flowVoiceSettings{border-top:1px solid #415747;margin-top:16px;padding-top:14px}
+#app .flowVoiceSettings>small:first-child{display:block;margin-bottom:8px}
+#app .flowVoiceSettings label{display:block;margin:10px 0 6px}
+#app .flowVoiceSettings select{margin-bottom:3px}
+#app .flowVoiceSettings #flowVoiceHint{display:block;line-height:1.4}
+#app .flowVoiceSettings input[type=range]{--vol:50%;width:100%}
+#app .flowVoiceSettings>small:last-child{display:block;margin-top:8px}
