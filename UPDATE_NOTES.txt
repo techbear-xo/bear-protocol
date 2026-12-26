@@ -1,91 +1,20 @@
-BEAR / PROTOCOL v1.6.2 — THE CROOKED SWORDS
+BEAR / PROTOCOL v1.7.0 — THE WINDS OF THE WOODLAND
+RELEASE CANDIDATE 2 — code and embedded Chromium checks completed; live iOS and service worker update not verified.
 
-- Weekly Quest Log: Schriftrolle neu gezeichnet, Textabstand an Trainingskarten angeglichen.
-- Boss Battles: gekreuzte Schwerter mit sauberer Klingenüberlagerung, global einheitlich.
-- Keine Änderungen an Mastery, Belohnungen oder Datenspeicherung.
-- App-Version und Service-Worker-Cache aktualisiert.
+Base: v1.6.2. Existing localStorage key unchanged. No destructive migration.
+- Bear Flow replaces the Academy entry, planning and statistics UI. Legacy Academy records and compatibility code remain for old backups; the unrelated Daily Adventure category The Curious Bear is retained.
+- 13 curated flows in five categories, 61 pose definitions, 200 exercise windows, 6 hours of practice. Category icons, per-flow benefits, instructions and alternatives.
+- Guided timer: 15/10 second transitions, 15 second initial preparation, German speech, soft audio tones, pause/resume, previous/next, early completion. Initial preparation is separate and not counted as exercise. Timer pauses when the app is hidden and restores in a paused state after reload. Screen wake lock is requested where available.
+- Flow Complete and Chronicle with actual practice time, completed pose count, actual pose protocol, notes, historical entry/edit/delete.
+- Flow daily rewards: qualifying individual practice >=300 seconds; aggregate qualifying practice per day, independently of Force/Engine. 300–900 seconds 25 XP / 5 AGI; >=901 seconds 50 XP / 10 AGI; 5 DIS per day. Below 300 seconds recorded but not rewarded. Hibernation suppresses AP/XP. All initial flows are non-demanding and not Active Recovery.
+- WQL: Any Flow or a specific curated flow, permanent and weekly plan. Hall of Fame: 8 visible and 3 undisclosed achievements. Nerdy Potato: The Flowing Bear; Big Picture includes Flow. Export includes Flow protocol. Handbook updated.
 
-Vor dem Einspielen wie gewohnt ein JSON-Backup erstellen.
+Verification in this environment: Node syntax checks, actual application scripts loaded in an isolated JavaScript VM with mocked browser APIs; content totals and reward boundary/aggregation tests, Hibernation reward suppression, specific/any WQL completion, historical reward replay, timer phase transitions, backup validation and achievement count. Full browser UI and service worker tests blocked by managed browser policy. iPhone speech, audio, wake lock, real-time timer and migration on actual device are not verified. Do not deploy to the live installation before testing. Back up existing data first. Secret achievement conditions not listed.
 
---- Release-Hinweise der v1.6.1 ---
-
-BEAR / PROTOCOL v1.6.1 — THE WOODLAND DIALOGS
-
-- Bear Age: vertikale Innenabstände und Absatzabstände reduziert.
-- Woodland Mentor: beide Dialogansichten kompakter, einheitliche dunklere
-  Auswahlkarten ohne zusätzliche Icon-Flächen.
-- Bestehende Texte, Ratschläge, Interaktionen und Mastery-Regeln unverändert.
-- App-Version und Service-Worker-Cache aktualisiert.
-
-Vor dem Einspielen wie gewohnt ein JSON-Backup erstellen. Nach dem Update
-die App vollständig schließen und erneut öffnen.
-
---- Release-Hinweise der v1.6.0 ---
-
-BEAR / PROTOCOL v1.6.0 — THE GRAND MASTERY REBALANCE
-RELEASE • Grundlage v1.5.7.9 (The Emergency Potato)
-
-WICHTIG: Vor dem Einspielen ein JSON-Backup der bisherigen App anlegen.
-Dieses ZIP ist das reguläre Update-Paket für v1.6.0. Es ersetzt die frühere TEST-ZIP.
-Der vorhandene Speicherschlüssel bleibt unverändert. Die Trainings-, Ritual- und
-Hibernation-Einträge werden nicht gelöscht. Die Mastery wird chronologisch auf
-Basis der bestehenden Historie nach den neuen Regeln berechnet. XP, Current,
-Peak, Lifetime und daraus abgeleitete Achievements können sich deshalb auch für
-vergangene Einträge ändern. Bestehende Main-Quest-Cutover-Regeln bleiben erhalten.
-Vor dem Deployment sowohl das alte App-Paket als auch den JSON-Spielstand sichern.
-Nach dem Deployment die App vollständig schließen und erneut öffnen, damit der
-neue Service Worker übernehmen kann. Version unter Settings kontrollieren.
-Bei Problemen nicht den lokalen Spielstand löschen; zunächst Backup sichern.
-
-MASTERY
-- Alle fünf Attribute: Maintenance 10, Flourishing 20 AP in 10 aktiven Tagen.
-- STR/END/AGI zusätzlich 2 gezielte Trainingstage; gezielte AGI-Qualifizierung
-  bewusst erst im Circus Update. Vorhandene Academy-AP bleiben erhalten,
-  die alte separate Academy-Skill-DIS-Gutschrift entfällt.
-- DIS: 5 AP je Tag und gezielter Trainingsart; für Maintenance/Flourishing
-  maximal 10 je Art im Zeitfenster; Flourishing zusätzlich Steady Roots (2/3
-  vollständig aktive abgeschlossene Wochen, je >=2 gezielte Trainingstage).
-- VIT: Rest & Roam Montag für vollständig aktive Vorwoche (0/5/5/10/10/10/5/0
-  AP bei 0–7 Belastungstagen). Flourishing zusätzlich 5 AP aus Active Recovery
-  und 2 abgeschlossene Ruhetage. Recovery auch an Belastungstagen.
-- Übergangsdefinition fordernder Challenges: Animal Flow, Kettlebell Flow,
-  Calisthenics, WOD & Conditioning. Force, Engine und Boss mit realer Leistung
-  ebenfalls Belastungstage; andere Adventures/Challenges derzeit nicht.
-- Ritual-AP für Aufbau und Maintenance, nicht für Flourishing.
-- Academy, Challenges, Daily Adventures: AP einmal je Aktivitätstyp/Tag,
-  keine gemeinsamen AP-Limits; XP je Bereich max. 10/Tag. Challenge/Boss teilen
-  wie bisher den XP-Topf. Erste gültige Aufzeichnung gewinnt bei Wiederholungen.
-  Alte individuelle DIS-Zuordnungen in Challenges werden nicht mehr belohnt;
-  übrige AP-Zuordnung bleibt erhalten. Main-Quest-Tagesaggregation bleibt.
-- Maintenance verbraucht Beiträge einmal; Decay erst nach Schonfrist + 7 Tagen.
-- Recovering separat vom Aktivitätsstatus, +50% Boost nur STR/END/AGI.
-- Volle Hibernation-Tage pausieren Zeitfenster und schließen die Woche von VIT
-  und Steady Roots aus. Kurzes Umschalten genügt nicht. AP/XP pausieren sofort.
-- Historische Neuberechnung; Mastery Guide aktualisiert; bestehende Karten unverändert.
-
-FEINSCHLIFF
-- Woodland Mentor: Sprechblasen-Icon neben der Überschrift, 6 Themen / 18 lokale Ratschläge.
-- Boss Arena Schwerter, Weekly Quest Log Schriftrolle, Data & Privacy Schloss.
-- Challenge Archive eigener Abschnitt; Challenge-/Übungskarten kompakter.
-- Timed Circuit Quest Complete: Dauer breit, redundantes The Circuit entfernt,
-  scrollbares Rundenprotokoll. Chronicle-Detail bleibt unverändert.
-- Bear Age Info kompakter, Schließen-X; Berechnung unverändert.
-
-PRÜFUNG
-- JavaScript-Syntax aller Skripte und Inline-Blöcke geprüft.
-- 12 isolierte JavaScript-Tests der Reward-/Mastery-Logik bestanden.
-- Vier 52-Wochen-Modelle im früheren Testlauf ausgeführt; keine verbindliche
-  Balancing-Prognose für den individuellen Spielstand.
-- Chromium-DOM-Test mit vollständig eingebundenen App-Skripten und simuliertem
-  Local Storage: Start von v1.5.7.9 und v1.6.0, Mastery-Karten, Mentor-Dialog,
-  Challenge Archive, Migration und Restore eines künstlichen v1.5.7.9-Spielstands
-  mit 28 Aktivitäten und 28 Ritualtagen erfolgreich. Geprüfte Aktivitäten,
-  Einstellungen, Vorlagen und Pläne blieben erhalten, XP wurden neu berechnet.
-  Backup-Vorschau, Restore, Emergency-Snapshot und Versionsprüfung 1.6.0 bestanden.
-- Release-Korrekturen: XP beim ersten Start normalisieren; Wochen-VIT in
-  Achievements mit tatsächlicher AP-Höhe berücksichtigen; DIS-Tagesgrenze auch
-  bei älteren Main-Quest-Einträgen sicherstellen; deterministische Reihenfolge.
-- Grenzen: kein echter iPhone-/Safari-/PWA- oder Offline-Service-Worker-Test,
-  kein Zugriff auf den tatsächlichen persönlichen JSON-Spielstand. Die
-  Browser-Navigation zu lokalen Testseiten wurde durch die Umgebung blockiert;
-  der DOM-Test verwendet eingebettete Skripte und nachgebildeten Local Storage.
+GRAND RELEASE INSPECTION / RC2
+- Manual previous/next navigation now uses a counted 15-second transition; corrected countdown display.
+- Historical edits preserve unrelated repeated/skipped position records. Zero-practice sessions cannot be saved.
+- Hibernation completion message retained. Invalid custom analytics range handled consistently. Flow backup timer state validation strengthened.
+- Existing aerobic analysis remains unchanged (Flow is not automatically an aerobic activity).
+- Chromium rendered the actual HTML/CSS/JS with external files embedded and a simulated localStorage implementation. Tests: clean boot; migration of two synthetic v1.6.2 logs preserving XP/AP and notes; all 13 content totals and balanced sides; boundary and daily reward aggregation; Hibernation reward suppression; planned specific Flow and Any Flow scheduling; simulated full and partial timer completion; chronological edits and removal of rewards at 4:59; analytics, Big Picture, Chronicle, Hall of Fame, settings, base page; spreadsheet export sheet construction; invalid draft timer rejection and paused draft reload. No real device, native storage persistence, service worker installation/update or iOS speech test.
+- BEFORE LIVE UPDATE: export JSON backup in v1.6.2 and retain the original v1.6.2 ZIP. Finish active quests. Deploy all files together. Close all app instances to allow the new service worker to activate; never clear site data. Verify version and existing records before recording real new activity. If reverting, use pre-update backup; do not assume v1.6.2 can safely interpret new Flow data.

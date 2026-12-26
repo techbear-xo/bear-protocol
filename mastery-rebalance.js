@@ -8,8 +8,8 @@ const grandSideType=(l,k)=>k==='academy'?'academy|'+(l.academy?.courseId||l.type
 function grandValid(l,logs){return l.date<=day()&&masteryEligible(l)&&!masteryDuplicate(l,logs)&&(!simpNewRules(l.date)||simpSideActual(l))}
 // Existing Academy contains structured skill and mobility courses; final AGI qualification is intentionally deferred to Circus.
 // A future course snapshot may explicitly mark an activity as targeted AGI.
-function grandAGI(l){return !!l.academy&&l.academy.targetedAGI===true&&simpAcademyActual(l)}
-function grandLoad(l){let k=rewardKind(l);if(l.boss?.spec)return bossPerformance(l.boss).reps>0;if(k==='strength')return simpActivityUnits(l,k)>0;if(k==='endurance')return simpActivityUnits(l,k)>0||(!simpNewRules(l.date)&&Number(l.minutes)>0);if(grandAGI(l))return true;if(k==='challenge')return simpSideActual(l)&&['Animal Flow','Kettlebell Flow','Calisthenics','WOD & Conditioning'].includes(l.challenge?.category);return false}
+function grandAGI(l){if(l.flow)return flowSeconds(l)>=300;return !!l.academy&&l.academy.targetedAGI===true&&simpAcademyActual(l)}
+function grandLoad(l){if(l.flow)return l.flow.loadDay===true&&flowSeconds(l)>=300;let k=rewardKind(l);if(l.boss?.spec)return bossPerformance(l.boss).reps>0;if(k==='strength')return simpActivityUnits(l,k)>0;if(k==='endurance')return simpActivityUnits(l,k)>0||(!simpNewRules(l.date)&&Number(l.minutes)>0);if(grandAGI(l))return true;if(k==='challenge')return simpSideActual(l)&&['Animal Flow','Kettlebell Flow','Calisthenics','WOD & Conditioning'].includes(l.challenge?.category);return false}
 // First valid completion, ordered by recorded start/ID rather than insertion order.
 function grandOrder(a,b){return (Number(a.started??a.id)||0)-(Number(b.started??b.id)||0)||String(a.id??'').localeCompare(String(b.id??''))||String(a.type).localeCompare(String(b.type))}
 function grandSideGroups(logs){let groups=new Map();for(let l of logs){let k=rewardKind(l);if(l.boss?.spec||!['academy','challenge','adventure'].includes(k)||!grandValid(l,logs))continue;let key=l.date+'|'+grandSideType(l,k),a=groups.get(key)||[];a.push(l);groups.set(key,a)}return groups}
